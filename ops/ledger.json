@@ -182,14 +182,15 @@
     "upload": "5b9751d0-c314-4170-82e9-8c37ae27525a",
     "revision": "e8ac2d34",
     "draft": "19193adb-e739-4bb2-be10-e81ce244c3bd",
-    "publication": "32c000eb-7cff-4ef4-84f4-c7588e782bde"
+    "publication": "32c000eb-7cff-4ef4-84f4-c7588e782bde",
+    "video": "77OG50zD0b8"
    },
    "exp": {
     "hook": "question"
    },
    "hook": "WHY WOULD LASKER SACRIFICE BOTH BISHOPS?",
    "cta": "TAKE THE 2ND BISHOP?",
-   "state": "drafted",
+   "state": "published",
    "history": [
     {
      "at": "2026-12-08T11:35:26Z",
@@ -216,6 +217,10 @@
     {
      "at": "2026-12-08T11:37:32Z",
      "state": "drafted"
+    },
+    {
+     "at": "2026-12-08T11:38:01Z",
+     "state": "published"
     }
    ],
    "meta": {
@@ -244,7 +249,15 @@
    }
   }
  },
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-08T11:38:01Z",
+   "kind": "publish",
+   "via": "vidiq",
+   "ep": "EP07",
+   "video": "77OG50zD0b8"
+  }
+ ],
  "experiments": [],
  "queue": [
   {
