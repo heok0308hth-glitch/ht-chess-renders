@@ -172,6 +172,25 @@
      "note": "rescheduled to 2026-12-12 09:00 KST (user: start Wed)"
     }
    ]
+  },
+  "EP07": {
+   "ep": "EP07",
+   "game": "Em. Lasker vs Bauer, Amsterdam 1889",
+   "publish_date": "2026-12-13",
+   "file": "HT_Chess_EP07_Lasker_Bauer.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "question"
+   },
+   "hook": "WHY WOULD LASKER SACRIFICE BOTH BISHOPS?",
+   "cta": "TAKE THE 2ND BISHOP?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-08T11:35:26Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [],
