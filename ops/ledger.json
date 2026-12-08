@@ -1,7 +1,7 @@
 {
  "version": 1,
  "config": {
-  "approval": "manual",
+  "approval": "auto",
   "publish_hour_kst": 9,
   "quota": {
    "vidiq": 3,
@@ -17,7 +17,8 @@
    "control": "question",
    "since": "2026-12-10",
    "design": "alternate-by-day from EP07; EP03-06 all number-contrast"
-  }
+  },
+  "windsor_expires": "2026-12-24"
  },
  "episodes": {
   "EP03": {
