@@ -102,6 +102,11 @@ arms = {e["publish_date"]: e["exp"]["hook"] for e in led["episodes"].values()}
 ok(len(set(arms.values())) == 2, f"alternating arms {arms}")
 v = P.judge(led)
 ok(v["verdict"] in ("KEEP", "REVERT", "WAIT", "NO-EFFECT"), v["line"])
+for e in led["episodes"].values():                     # Windsor gone: only public numbers left
+    e["metrics"] = [{"age_h": 48, "views": 1000 + (500 if e["exp"]["hook"] == "number-contrast" else 0), "likes": 40}]
+    e.pop("m48", None); P.fix_m48(e)
+v2 = P.judge(led)
+ok(v2.get("metric") == "like_pct", f"falls back to a public metric: {v2['line']}")
 nv = P.close_and_rotate(led, {"verdict": "KEEP", "line": "x"})
 ok(nv and nv["var"] == "first_frame", f"next variable {nv and nv['var']}")
 

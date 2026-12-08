@@ -98,6 +98,8 @@ def fix_m48(e):
         m = {"views": best.get("views"), "avg_pct": best.get("avg_pct"), "subs": best.get("subs"), "age_h": best["age_h"]}
         if best.get("engaged") is not None and best.get("views"):
             m["engaged_pct"] = round(100 * best["engaged"] / best["views"], 1)
+        if best.get("likes") is not None and best.get("views"):
+            m["like_pct"] = round(100 * best["likes"] / best["views"], 2)
         e["m48"] = m
 
 
@@ -129,27 +131,31 @@ def judge(led):
         return {"verdict": "NONE", "line": "no experiment set (ap.py pulse next)"}
     since = x.get("since", "0000")
     eps = [e for e in led["episodes"].values() if e.get("m48") and (e.get("publish_date") or "") >= since]
-    def metric(e):
-        m = e["m48"]
-        return m.get("engaged_pct") if m.get("engaged_pct") is not None else m.get("avg_pct")
-    A = [metric(e) for e in eps if e.get("exp", {}).get(var) == val and metric(e) is not None]
-    B = [metric(e) for e in eps if e.get("exp", {}).get(var) not in (None, val) and metric(e) is not None]
-    base = {"var": var, "value": val, "nA": len(A), "nB": len(B)}
-    if len(A) < 3 or len(B) < 3:
-        return {**base, "verdict": "WAIT", "line": f"{var}={val}: WAIT (variant {len(A)} / control {len(B)}, need 3+3)"}
+    # best metric that BOTH arms have for 3+ episodes: engaged% (Windsor) → avg view % → like rate → 48h views.
+    # After the Windsor trial (no paid plan) only public numbers remain, and alternating days keep views comparable.
+    va = [e for e in eps if e.get("exp", {}).get(var) == val]
+    vb = [e for e in eps if e.get("exp", {}).get(var) not in (None, val)]
+    key = next((k for k in ("engaged_pct", "avg_pct", "like_pct", "views")
+                if sum(e["m48"].get(k) is not None for e in va) >= 3 and sum(e["m48"].get(k) is not None for e in vb) >= 3), None)
+    A = [e["m48"][key] for e in va if key and e["m48"].get(key) is not None]
+    B = [e["m48"][key] for e in vb if key and e["m48"].get(key) is not None]
+    base = {"var": var, "value": val, "nA": len(va), "nB": len(vb), "metric": key}
+    if not key:
+        return {**base, "verdict": "WAIT", "line": f"{var}={val}: WAIT (variant {len(va)} / control {len(vb)}, need 3+3 with a shared metric)"}
     mA, mB = sum(A) / len(A), sum(B) / len(B)
     lo, hi = boot(A, B)
     d = mA - mB
-    if lo > 0 and d >= 2:
+    thr = {"engaged_pct": 2, "avg_pct": 2, "like_pct": 0.3}.get(key, 0.15 * max(1.0, (mA + mB) / 2))
+    if lo > 0 and d >= thr:
         v = "KEEP"
-    elif hi < 0 and d <= -2:
+    elif hi < 0 and d <= -thr:
         v = "REVERT"
     elif len(A) + len(B) >= 14:
         v = "NO-EFFECT"
     else:
         v = "WAIT"
     return {**base, "verdict": v, "diff": round(d, 1), "ci90": [round(lo, 1), round(hi, 1)],
-            "line": f"{var}={val}: {v} · engaged {mA:.1f}% vs {mB:.1f}% (Δ{d:+.1f}, 90% CI {lo:+.1f}…{hi:+.1f}, n={len(A)}+{len(B)})"}
+            "line": f"{var}={val}: {v} · {key} {mA:.1f} vs {mB:.1f} (Δ{d:+.1f}, 90% CI {lo:+.1f}…{hi:+.1f}, n={len(A)}+{len(B)})"}
 
 
 def next_var(led):

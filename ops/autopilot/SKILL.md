@@ -51,7 +51,7 @@ AP="python3 <이 폴더>/scripts/ap.py"      # doctor · ledger · gate · dispa
 `$AP dispatch` (요약) / `$AP dispatch --json` (실행할 단계 전부) / `--apply-moves` (지나간 슬롯 재배치를 장부에 반영)
 - 대상: 승인된 편(auto 모드면 gate PASS). 공개일 빠른 순. 하루 한 편, 09:00 KST.
 - 한도는 태평양 날짜 기준(17:00 KST 리셋): vidIQ publish `quota.vidiq`(3) → Windsor upload `quota.windsor`(1) → 나머지는 deferred.
-- `config windsor_expires`(현재 2026-12-24, Windsor 체험판 끝) 이후에는 Windsor 경로와 예약 확정 단계를 자동으로 뺀다(vidIQ만). 성과는 HT SCOPE 공개 수치로, 시청 유지가 필요하면 vidIQ 분석(5cr)으로 대신한다.
+- `config windsor_expires`(현재 2026-12-24, Windsor 체험판 끝) 이후에는 Windsor 경로와 예약 확정 단계를 자동으로 뺀다(vidIQ만). 성과는 HT SCOPE 공개 수치로 대신한다(사용자: 유료 전환 안 함). 만료 직전(12-23) 실행에서 Windsor 전체 기간을 한 번 더 받아 m48을 확정해 둔다.
 - 09:00 슬롯까지 45분이 안 남았거나 지났으면 그 편을 비어 있는 다음 날로 옮긴다. 늦게 올려서 다른 날 편과 겹치게 두지 않는다.
 - 각 action의 `steps`를 순서대로 실행하고, 단계마다 `record` 줄의 명령으로 결과 id를 장부에 남긴다. 단계 `args`는 실제 도구 스키마에 맞춰 둔 것이다.
   vidIQ 경로: `vidiq_video_upload` → `vidiq_social_post_draft_create` → (`draft_get`으로 publishAt 확인) → `vidiq_social_post_publish` → Windsor `update_video_details`로 예약 확정.
@@ -70,6 +70,8 @@ AP="python3 <이 폴더>/scripts/ap.py"      # doctor · ledger · gate · dispa
 3. 실험은 **하루씩 번갈아** 배정한다(`$AP pulse arm 2026-12-14` → 그날의 훅 종류 등). 같은 주, 같은 채널 크기에서 비교하므로 주차끼리 비교할 때 생기는 착시가 없다.
    `ledger add` 때 그날의 arm이 자동으로 `exp`에 기록된다. 제작은 그 값을 따른다.
 4. `$AP pulse judge` → engaged%(스와이프 대용) 비교, 부트스트랩 90% 신뢰구간. 양쪽 3편씩 모이기 전엔 WAIT.
+   Windsor가 끝나면(유료 전환 안 함, 12-24) 양쪽에 공통으로 있는 지표로 자동 전환한다: engaged% → 평균 시청률 → 좋아요율 → 48h 조회수.
+   공개 수치는 HT SCOPE `video <ids> --json`(1u/50개)로 매일 받는다. 하루씩 번갈아 배정하므로 조회수 비교도 공정하다.
    KEEP/REVERT/NO-EFFECT가 나오면 `--close`로 기록하고 변수 은행의 다음 변수로 넘어간다.
 
 ## 6. HT QUEUE — 기보 창고
