@@ -124,6 +124,16 @@
    "status": "todo"
   },
   {
+   "n": 15,
+   "game": "Karpov vs Kasparov, World Ch. Game 16, 1985",
+   "status": "todo"
+  },
+  {
+   "n": 16,
+   "game": "Fischer vs Spassky, World Ch. Game 6, 1972",
+   "status": "todo"
+  },
+  {
    "n": 17,
    "game": "Short vs Timman, Tilburg 1991 (king walk)",
    "status": "todo"
@@ -136,6 +146,11 @@
   {
    "n": 19,
    "game": "Bogoljubov vs Alekhine, Hastings 1922",
+   "status": "todo"
+  },
+  {
+   "n": 20,
+   "game": "Shirov vs Topalov, Linares 1998 (…Bh3!!)",
    "status": "todo"
   },
   {
@@ -161,6 +176,11 @@
   {
    "n": 25,
    "game": "Bai Jinshi vs Ding Liren, Chinese League 2017",
+   "status": "todo"
+  },
+  {
+   "n": 26,
+   "game": "Carlsen vs Ernst, Wijk aan Zee 2004",
    "status": "todo"
   },
   {
