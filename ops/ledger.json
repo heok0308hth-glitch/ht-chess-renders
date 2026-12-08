@@ -252,7 +252,8 @@
     "fails": [],
     "warns": []
    },
-   "note": "publish_at pinned via Windsor"
+   "note": "hook=question",
+   "score": 85
   }
  },
  "events": [
