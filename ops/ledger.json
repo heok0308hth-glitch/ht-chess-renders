@@ -14,10 +14,141 @@
   "experiment": {
    "var": "hook",
    "value": "number-contrast",
-   "since": "2026-12-10"
+   "control": "question",
+   "since": "2026-12-10",
+   "design": "alternate-by-day from EP07; EP03-06 all number-contrast"
   }
  },
- "episodes": {},
+ "episodes": {
+  "EP03": {
+   "ep": "EP03",
+   "game": "Immortal Game",
+   "publish_date": "2026-12-10",
+   "file": "HT_Chess_EP03_Immortal_Game.mp4",
+   "ids": {
+    "video": "TatFyoBl5MI"
+   },
+   "score": 85,
+   "hook": "DOWN 2 ROOKS AND A QUEEN ...STILL MATES.",
+   "cta": "WOULD YOU TAKE THE QUEEN?",
+   "exp": {
+    "hook": "number-contrast"
+   },
+   "meta": {
+    "title": "The Immortal Game: He Sacrificed EVERYTHING (1851)",
+    "categoryId": "20"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-08T00:00:00Z",
+    "note": "legacy: manual QA before AUTOPILOT"
+   },
+   "state": "scheduled",
+   "history": [
+    {
+     "at": "2026-12-08T10:34:37Z",
+     "state": "scheduled",
+     "note": "seeded from board 12-08 (private, publish 09:00 KST confirmed)"
+    }
+   ]
+  },
+  "EP04": {
+   "ep": "EP04",
+   "game": "Evergreen Game",
+   "publish_date": "2026-12-11",
+   "file": "HT_Chess_EP04_Evergreen_Game.mp4",
+   "ids": {
+    "video": "Bci-25hcueo"
+   },
+   "score": 83,
+   "hook": "ROOK GONE. QUEEN GONE. MATE IN 4.",
+   "cta": "WOULD YOU TAKE THE ROOK?",
+   "exp": {
+    "hook": "number-contrast"
+   },
+   "meta": {
+    "title": "Evergreen Game: Why He Gave Away His Queen (1852)",
+    "categoryId": "20"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-08T00:00:00Z",
+    "note": "legacy: manual QA before AUTOPILOT"
+   },
+   "state": "scheduled",
+   "history": [
+    {
+     "at": "2026-12-08T10:34:37Z",
+     "state": "scheduled",
+     "note": "seeded from board 12-08 (private, publish 09:00 KST confirmed)"
+    }
+   ]
+  },
+  "EP05": {
+   "ep": "EP05",
+   "game": "Kasparov vs Topalov 1999",
+   "publish_date": "2026-12-12",
+   "file": "HT_Chess_EP05_Kasparovs_Immortal.mp4",
+   "ids": {
+    "video": "9qT92DWhpl0"
+   },
+   "score": 84,
+   "hook": "4 SACRIFICES. KING DRAGGED TO RANK 1.",
+   "cta": "DID YOU COUNT ALL 4?",
+   "exp": {
+    "hook": "number-contrast"
+   },
+   "meta": {
+    "title": "Why Kasparov Gave Away His Rook (Immortal, 1999)",
+    "categoryId": "20"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-08T00:00:00Z",
+    "note": "legacy: manual QA before AUTOPILOT"
+   },
+   "state": "scheduled",
+   "history": [
+    {
+     "at": "2026-12-08T10:34:37Z",
+     "state": "scheduled",
+     "note": "seeded from board 12-08 (private, publish 09:00 KST confirmed)"
+    }
+   ]
+  },
+  "EP06": {
+   "ep": "EP06",
+   "game": "Réti vs Tartakower, Vienna 1910",
+   "publish_date": "2026-12-13",
+   "file": "HT_Chess_EP06_Reti_Tartakower.mp4",
+   "ids": {
+    "video": "--opUCjGYKQ"
+   },
+   "score": 86,
+   "hook": "11 MOVES. 1 QUEEN SAC. GAME OVER.",
+   "cta": "SEEN THIS TRAP BEFORE?",
+   "exp": {
+    "hook": "number-contrast"
+   },
+   "meta": {
+    "title": "Reti vs Tartakower: The 11-Move Queen Sac Trap",
+    "categoryId": "20"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-08T00:00:00Z",
+    "note": "legacy: manual QA before AUTOPILOT"
+   },
+   "state": "scheduled",
+   "history": [
+    {
+     "at": "2026-12-08T10:34:37Z",
+     "state": "scheduled",
+     "note": "seeded from board 12-08 (private, publish 09:00 KST confirmed)"
+    }
+   ]
+  }
+ },
  "events": [],
  "experiments": [],
  "queue": [
