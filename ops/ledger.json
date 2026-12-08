@@ -178,13 +178,15 @@
    "game": "Em. Lasker vs Bauer, Amsterdam 1889",
    "publish_date": "2026-12-13",
    "file": "HT_Chess_EP07_Lasker_Bauer.mp4",
-   "ids": {},
+   "ids": {
+    "upload": "5b9751d0-c314-4170-82e9-8c37ae27525a"
+   },
    "exp": {
     "hook": "question"
    },
    "hook": "WHY WOULD LASKER SACRIFICE BOTH BISHOPS?",
    "cta": "TAKE THE 2ND BISHOP?",
-   "state": "relayed",
+   "state": "uploaded",
    "history": [
     {
      "at": "2026-12-08T11:35:26Z",
@@ -203,6 +205,10 @@
     {
      "at": "2026-12-08T11:37:11Z",
      "state": "relayed"
+    },
+    {
+     "at": "2026-12-08T11:37:13Z",
+     "state": "uploaded"
     }
    ],
    "meta": {
