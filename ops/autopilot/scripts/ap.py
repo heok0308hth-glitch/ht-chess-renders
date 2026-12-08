@@ -327,7 +327,7 @@ def build():
     sp.add_parser("doctor").set_defaults(f=c_doctor)
     s = sp.add_parser("ledger"); s.add_argument("op"); s.add_argument("args", nargs="*")
     s.add_argument("--date"); s.add_argument("--file"); s.add_argument("--game"); s.add_argument("--exp", nargs="*")
-    s.add_argument("--hook"); s.add_argument("--cta"); s.add_argument("--id", nargs="*"); s.add_argument("--note")
+    s.add_argument("--hook"); s.add_argument("--cta"); s.add_argument("--id", nargs="*", action="extend"); s.add_argument("--note")
     s.add_argument("--score"); s.add_argument("--warn-ok", action="store_true"); s.add_argument("--block"); s.add_argument("--unblock", action="store_true")
     s.add_argument("--force", action="store_true"); s.add_argument("--via", choices=["vidiq", "windsor"]); s.add_argument("--video")
     s.add_argument("--scheduled", action="store_true"); s.set_defaults(f=c_ledger)
