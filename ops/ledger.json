@@ -180,7 +180,9 @@
    "file": "HT_Chess_EP07_Lasker_Bauer.mp4",
    "ids": {
     "upload": "5b9751d0-c314-4170-82e9-8c37ae27525a",
-    "revision": "e8ac2d34"
+    "revision": "e8ac2d34",
+    "draft": "19193adb-e739-4bb2-be10-e81ce244c3bd",
+    "publication": "32c000eb-7cff-4ef4-84f4-c7588e782bde"
    },
    "exp": {
     "hook": "question"
