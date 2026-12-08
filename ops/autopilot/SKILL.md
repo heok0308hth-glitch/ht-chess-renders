@@ -92,7 +92,7 @@ YouTube API는 새 최상위 댓글을 달 수 없다(vidIQ·Windsor 모두 답�
 ## 7. 실행 책임 분담 — 예약 작업 두 개
 | 예약 작업 | 시각 | 하는 일 |
 |---|---|---|
-| HT CHESS 주간 쇼츠 제작 | 수 13:49 KST | 7편 렌더 → `ledger add`·`meta` → `gate --record` → 승인 목록 보고(manual) → `dispatch` 실행 |
+| HT CHESS 주간 쇼츠 제작 | 월 01:01 KST | 7편 렌더 → `ledger add`·`meta` → `gate --record` → 승인 목록 보고(manual) → `dispatch` 실행 |
 | HT AUTOPILOT 일일 디스패치 | 매일 17:23 KST (한도 리셋 직후) | `dispatch --apply-moves` 실행 → relay clean → `pulse ingest`·`judge` → 다음 경기 1–2개 검증 → 상황판 갱신 |
 
 사용자의 "올려"가 대화 중에 오면 그 자리에서 `ledger set EP approved` 후 `dispatch`를 바로 돌린다.
