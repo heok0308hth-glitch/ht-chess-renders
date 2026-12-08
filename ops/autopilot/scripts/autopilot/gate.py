@@ -255,6 +255,8 @@ def check_meta(meta, led=None):
         out.append(F("WARN", "meta", "description lacks #shorts"))
     if not 2 <= len(tags_in_desc) <= 4:
         out.append(F("WARN", "meta", f"{len(tags_in_desc)} hashtags in description (rule: 2–3 + #shorts)"))
+    if not (re.search(r"\bvs\b", desc) and re.search(r"\b1[5-9]\d\d|20\d\d\b", desc) and "Opening:" in desc):
+        out.append(F("WARN", "meta", "description lacks the game card (Name: White vs Black / Date: … / Opening: …)"))
     if "?" not in desc:
         out.append(F("WARN", "meta", "description has no comment question (rule 6)"))
     tags = meta.get("tags", [])

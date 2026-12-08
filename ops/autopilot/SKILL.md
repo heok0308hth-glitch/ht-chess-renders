@@ -38,7 +38,7 @@ AP="python3 <이 폴더>/scripts/ap.py"      # doctor · ledger · gate · dispa
 | motion | 첫 0.5초 정지(규칙 1), 7초 넘게 아무것도 안 움직임, 초당 3회 넘는 큰 섬광 | 4초 넘는 정지(규칙 4), 10초에 컷 9개 초과, 루프 이음새 약함(규칙 5), 0.3초 넘는 검은 화면 |
 | safe (OCR 1초 간격) | 하단 UI(y>1500)·오른쪽 버튼 줄(x>960, y 980–1760)에 글자 | 상단 바(y<150)·왼쪽 가장자리 |
 | spec | chess `qa.py check` 실패(페이싱·카메라·훅 길이) | — |
-| meta | 제목 없음/60자 초과, 태그 500자 초과, 과거 publishAt, 같은 날 다른 편 | #shorts·해시태그 2–3·댓글 질문 없음, 태그 수, 09:00 KST 아님, HT SCOPE 제목 점수 < 90 |
+| meta | 제목 없음/60자 초과, 태그 500자 초과, 과거 publishAt, 같은 날 다른 편 | 경기 카드(`이름: 백 vs 흑` / `Date: … · 장소` / `Opening: … (ECO) · 결과`) 없음, #shorts·해시태그 2–3·댓글 질문 없음, 태그 수, 09:00 KST 아님, HT SCOPE 제목 점수 < 90 |
 | same | — | 최근 6편과 제목 골격이 같음, 최근 3편과 훅 골격이 같음, 직전 2편과 CTA가 같음 |
 
 - **업로드용 사본(maxrate 18M)을 검사한다.** 원본 CRF18은 93MB 안팎이라 릴레이 한도에 걸릴 수 있다. 한 편 검사는 30초 영상 기준 약 70초(OCR 포함).
@@ -46,6 +46,14 @@ AP="python3 <이 폴더>/scripts/ap.py"      # doctor · ledger · gate · dispa
 - WARN은 시트를 보고 괜찮으면 `ledger set EP --warn-ok`, 아니면 고쳐서 다시 gate. FAIL은 고치기 전에는 못 나간다.
 - `same`은 YouTube의 반복·양산형 콘텐츠 정책을 막는 장치다. 걸리면 제목·훅·CTA 문장 구조를 바꾼다(경기 내용은 원래 다르다).
 - 일반 영상(Claude 일상 쇼츠 등)은 `--kind general`(15–60s).
+
+경기 카드 형식(설명 첫 3줄, 영어). 날짜·장소·오프닝은 기보 검증 때 본 출처의 값만 쓴다:
+```
+The Immortal Game: Adolf Anderssen vs Lionel Kieseritzky
+Date: June 21, 1851 · London (casual game during the London 1851 tournament)
+Opening: King's Gambit Accepted, Bishop's Gambit (C33) · White wins in 23 moves
+```
+YouTube API는 새 최상위 댓글을 달 수 없다(vidIQ·Windsor 모두 답글만 가능). 경기 정보는 설명에 넣는다.
 
 ## 3. HT DISPATCH — 오늘 나갈 것과 정확한 호출 목록
 `$AP dispatch` (요약) / `$AP dispatch --json` (실행할 단계 전부) / `--apply-moves` (지나간 슬롯 재배치를 장부에 반영)
