@@ -184,7 +184,7 @@
    },
    "hook": "WHY WOULD LASKER SACRIFICE BOTH BISHOPS?",
    "cta": "TAKE THE 2ND BISHOP?",
-   "state": "approved",
+   "state": "relayed",
    "history": [
     {
      "at": "2026-12-08T11:35:26Z",
@@ -199,6 +199,10 @@
      "at": "2026-12-08T11:36:22Z",
      "state": "approved",
      "note": "auto: gate PASS"
+    },
+    {
+     "at": "2026-12-08T11:37:11Z",
+     "state": "relayed"
     }
    ],
    "meta": {
