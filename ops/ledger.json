@@ -190,7 +190,7 @@
    },
    "hook": "WHY WOULD LASKER SACRIFICE BOTH BISHOPS?",
    "cta": "TAKE THE 2ND BISHOP?",
-   "state": "published",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-08T11:35:26Z",
@@ -221,6 +221,11 @@
     {
      "at": "2026-12-08T11:38:01Z",
      "state": "published"
+    },
+    {
+     "at": "2026-12-08T11:38:16Z",
+     "state": "scheduled",
+     "note": "publish_at pinned via Windsor"
     }
    ],
    "meta": {
@@ -246,7 +251,8 @@
     "at": "2026-12-08T11:36:21Z",
     "fails": [],
     "warns": []
-   }
+   },
+   "note": "publish_at pinned via Windsor"
   }
  },
  "events": [
