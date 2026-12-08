@@ -184,11 +184,21 @@
    },
    "hook": "WHY WOULD LASKER SACRIFICE BOTH BISHOPS?",
    "cta": "TAKE THE 2ND BISHOP?",
-   "state": "built",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-08T11:35:26Z",
      "state": "built"
+    },
+    {
+     "at": "2026-12-08T11:36:22Z",
+     "state": "gated",
+     "note": "PASS"
+    },
+    {
+     "at": "2026-12-08T11:36:22Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -208,6 +218,12 @@
     ],
     "categoryId": "20",
     "keyword": "double bishop sacrifice"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-08T11:36:21Z",
+    "fails": [],
+    "warns": []
    }
   }
  },
