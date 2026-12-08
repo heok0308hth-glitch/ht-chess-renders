@@ -1,0 +1,149 @@
+{
+ "version": 1,
+ "config": {
+  "approval": "manual",
+  "publish_hour_kst": 9,
+  "quota": {
+   "vidiq": 3,
+   "windsor": 1
+  },
+  "channel_id": "UCJFcmaq2XG_lt-oOj8uWDzA",
+  "windsor_account": "166354",
+  "relay_raw": "https://raw.githubusercontent.com/heok0308hth-glitch/ht-chess-renders/relay/",
+  "category_id": "20",
+  "experiment": {
+   "var": "hook",
+   "value": "number-contrast",
+   "since": "2026-12-10"
+  }
+ },
+ "episodes": {},
+ "events": [],
+ "experiments": [],
+ "queue": [
+  {
+   "n": 1,
+   "game": "Immortal Game",
+   "status": "used",
+   "ep": "EP03"
+  },
+  {
+   "n": 2,
+   "game": "Evergreen Game",
+   "status": "used",
+   "ep": "EP04"
+  },
+  {
+   "n": 3,
+   "game": "Kasparov vs Topalov 1999",
+   "status": "used",
+   "ep": "EP05"
+  },
+  {
+   "n": 4,
+   "game": "Réti vs Tartakower, Vienna 1910",
+   "status": "used",
+   "ep": "EP06"
+  },
+  {
+   "n": 5,
+   "game": "Em. Lasker vs Bauer, Amsterdam 1889 (double bishop sacrifice)",
+   "status": "todo"
+  },
+  {
+   "n": 6,
+   "game": "R. Byrne vs Fischer, US Championship 1963",
+   "status": "todo"
+  },
+  {
+   "n": 7,
+   "game": "Ed. Lasker vs Thomas, London 1912 (king hunt)",
+   "status": "todo"
+  },
+  {
+   "n": 8,
+   "game": "Rotlewi vs Rubinstein, Łódź 1907",
+   "status": "todo"
+  },
+  {
+   "n": 9,
+   "game": "Polugaevsky vs Nezhmetdinov, Sochi 1958",
+   "status": "todo"
+  },
+  {
+   "n": 10,
+   "game": "Steinitz vs von Bardeleben, Hastings 1895",
+   "status": "todo"
+  },
+  {
+   "n": 11,
+   "game": "Levitsky vs Marshall, Breslau 1912 (gold coins)",
+   "status": "todo"
+  },
+  {
+   "n": 12,
+   "game": "Torre vs Em. Lasker, Moscow 1925 (windmill)",
+   "status": "todo"
+  },
+  {
+   "n": 13,
+   "game": "Botvinnik vs Capablanca, AVRO 1938",
+   "status": "todo"
+  },
+  {
+   "n": 14,
+   "game": "Deep Blue vs Kasparov, Game 6, 1997",
+   "status": "todo"
+  },
+  {
+   "n": 17,
+   "game": "Short vs Timman, Tilburg 1991 (king walk)",
+   "status": "todo"
+  },
+  {
+   "n": 18,
+   "game": "Morphy vs Paulsen, New York 1857",
+   "status": "todo"
+  },
+  {
+   "n": 19,
+   "game": "Bogoljubov vs Alekhine, Hastings 1922",
+   "status": "todo"
+  },
+  {
+   "n": 21,
+   "game": "Aronian vs Anand, Wijk aan Zee 2013",
+   "status": "todo"
+  },
+  {
+   "n": 22,
+   "game": "Ivanchuk vs Yusupov, Brussels 1991",
+   "status": "todo"
+  },
+  {
+   "n": 23,
+   "game": "Nezhmetdinov vs Chernikov, Rostov 1962",
+   "status": "todo"
+  },
+  {
+   "n": 24,
+   "game": "Petrosian vs Pachman, Bled 1961",
+   "status": "todo"
+  },
+  {
+   "n": 25,
+   "game": "Bai Jinshi vs Ding Liren, Chinese League 2017",
+   "status": "todo"
+  },
+  {
+   "n": 27,
+   "game": "Tal vs Larsen, Candidates Game 10, 1965",
+   "status": "todo"
+  },
+  {
+   "n": 28,
+   "game": "Spassky vs Bronstein, Leningrad 1960",
+   "status": "todo"
+  }
+ ]
+}
