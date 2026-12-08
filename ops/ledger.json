@@ -15,7 +15,7 @@
    "var": "hook",
    "value": "number-contrast",
    "control": "question",
-   "since": "2026-12-10",
+   "since": "2026-12-09",
    "design": "alternate-by-day from EP07; EP03-06 all number-contrast"
   },
   "windsor_expires": "2026-12-24"
@@ -24,7 +24,7 @@
   "EP03": {
    "ep": "EP03",
    "game": "Immortal Game",
-   "publish_date": "2026-12-10",
+   "publish_date": "2026-12-09",
    "file": "HT_Chess_EP03_Immortal_Game.mp4",
    "ids": {
     "video": "TatFyoBl5MI"
@@ -51,13 +51,18 @@
      "at": "2026-12-08T10:34:37Z",
      "state": "scheduled",
      "note": "seeded from board 12-08 (private, publish 09:00 KST confirmed)"
+    },
+    {
+     "at": "2026-12-08T11:12:00Z",
+     "state": "scheduled",
+     "note": "rescheduled to 2026-12-09 09:00 KST (user: start Wed)"
     }
    ]
   },
   "EP04": {
    "ep": "EP04",
    "game": "Evergreen Game",
-   "publish_date": "2026-12-11",
+   "publish_date": "2026-12-10",
    "file": "HT_Chess_EP04_Evergreen_Game.mp4",
    "ids": {
     "video": "Bci-25hcueo"
@@ -84,13 +89,18 @@
      "at": "2026-12-08T10:34:37Z",
      "state": "scheduled",
      "note": "seeded from board 12-08 (private, publish 09:00 KST confirmed)"
+    },
+    {
+     "at": "2026-12-08T11:12:00Z",
+     "state": "scheduled",
+     "note": "rescheduled to 2026-12-10 09:00 KST (user: start Wed)"
     }
    ]
   },
   "EP05": {
    "ep": "EP05",
    "game": "Kasparov vs Topalov 1999",
-   "publish_date": "2026-12-12",
+   "publish_date": "2026-12-11",
    "file": "HT_Chess_EP05_Kasparovs_Immortal.mp4",
    "ids": {
     "video": "9qT92DWhpl0"
@@ -117,13 +127,18 @@
      "at": "2026-12-08T10:34:37Z",
      "state": "scheduled",
      "note": "seeded from board 12-08 (private, publish 09:00 KST confirmed)"
+    },
+    {
+     "at": "2026-12-08T11:12:00Z",
+     "state": "scheduled",
+     "note": "rescheduled to 2026-12-11 09:00 KST (user: start Wed)"
     }
    ]
   },
   "EP06": {
    "ep": "EP06",
    "game": "Réti vs Tartakower, Vienna 1910",
-   "publish_date": "2026-12-13",
+   "publish_date": "2026-12-12",
    "file": "HT_Chess_EP06_Reti_Tartakower.mp4",
    "ids": {
     "video": "--opUCjGYKQ"
@@ -150,6 +165,11 @@
      "at": "2026-12-08T10:34:37Z",
      "state": "scheduled",
      "note": "seeded from board 12-08 (private, publish 09:00 KST confirmed)"
+    },
+    {
+     "at": "2026-12-08T11:12:00Z",
+     "state": "scheduled",
+     "note": "rescheduled to 2026-12-12 09:00 KST (user: start Wed)"
     }
    ]
   }
