@@ -262,6 +262,13 @@
    "via": "vidiq",
    "ep": "EP07",
    "video": "77OG50zD0b8"
+  },
+  {
+   "at": "2026-12-08T11:38:21Z",
+   "kind": "publish",
+   "via": "vidiq",
+   "ep": "pre-ledger",
+   "note": "vidIQ reported 1 left today; earlier upload outside ledger"
   }
  ],
  "experiments": [],
