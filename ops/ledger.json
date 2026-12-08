@@ -179,14 +179,15 @@
    "publish_date": "2026-12-13",
    "file": "HT_Chess_EP07_Lasker_Bauer.mp4",
    "ids": {
-    "upload": "5b9751d0-c314-4170-82e9-8c37ae27525a"
+    "upload": "5b9751d0-c314-4170-82e9-8c37ae27525a",
+    "revision": "e8ac2d34"
    },
    "exp": {
     "hook": "question"
    },
    "hook": "WHY WOULD LASKER SACRIFICE BOTH BISHOPS?",
    "cta": "TAKE THE 2ND BISHOP?",
-   "state": "uploaded",
+   "state": "drafted",
    "history": [
     {
      "at": "2026-12-08T11:35:26Z",
@@ -209,6 +210,10 @@
     {
      "at": "2026-12-08T11:37:13Z",
      "state": "uploaded"
+    },
+    {
+     "at": "2026-12-08T11:37:32Z",
+     "state": "drafted"
     }
    ],
    "meta": {
