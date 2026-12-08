@@ -66,6 +66,11 @@ ok(mv["to"] not in {"2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "202
 ok("EP14" not in [a["ep"] for a in p["actions"]] + p["deferred"], "unapproved never dispatched")
 ok(p["actions"][2]["steps"][0]["args"]["params"]["publish_at"] == "2026-12-14T09:00:00+09:00", "Windsor gets 09:00 KST publish_at")
 ok(p["actions"][0]["steps"][1]["args"]["destinations"][0]["categoryId"] == 20, "vidIQ draft categoryId int 20")
+led["config"]["windsor_expires"] = "2026-12-10"
+p2 = D.plan(led)
+ok(p2["quota_left"]["windsor"] == 0 and all(a["via"] == "vidiq" for a in p2["actions"]), "after Windsor trial: vidIQ only")
+ok(not any("Windsor" in st["tool"] for a in p2["actions"] for st in a["steps"]), "after Windsor trial: no Windsor steps")
+led["config"].pop("windsor_expires")
 led["config"]["approval"] = "auto"
 led["episodes"]["EP14"]["gate"]["verdict"] = "PASS"
 ok("EP14" in [a["ep"] for a in D.plan(led)["actions"]] + D.plan(led)["deferred"], "auto mode: gate PASS is approval")

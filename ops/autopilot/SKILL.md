@@ -51,6 +51,7 @@ AP="python3 <이 폴더>/scripts/ap.py"      # doctor · ledger · gate · dispa
 `$AP dispatch` (요약) / `$AP dispatch --json` (실행할 단계 전부) / `--apply-moves` (지나간 슬롯 재배치를 장부에 반영)
 - 대상: 승인된 편(auto 모드면 gate PASS). 공개일 빠른 순. 하루 한 편, 09:00 KST.
 - 한도는 태평양 날짜 기준(17:00 KST 리셋): vidIQ publish `quota.vidiq`(3) → Windsor upload `quota.windsor`(1) → 나머지는 deferred.
+- `config windsor_expires`(현재 2026-12-24, Windsor 체험판 끝) 이후에는 Windsor 경로와 예약 확정 단계를 자동으로 뺀다(vidIQ만). 성과는 HT SCOPE 공개 수치로, 시청 유지가 필요하면 vidIQ 분석(5cr)으로 대신한다.
 - 09:00 슬롯까지 45분이 안 남았거나 지났으면 그 편을 비어 있는 다음 날로 옮긴다. 늦게 올려서 다른 날 편과 겹치게 두지 않는다.
 - 각 action의 `steps`를 순서대로 실행하고, 단계마다 `record` 줄의 명령으로 결과 id를 장부에 남긴다. 단계 `args`는 실제 도구 스키마에 맞춰 둔 것이다.
   vidIQ 경로: `vidiq_video_upload` → `vidiq_social_post_draft_create` → (`draft_get`으로 publishAt 확인) → `vidiq_social_post_publish` → Windsor `update_video_details`로 예약 확정.

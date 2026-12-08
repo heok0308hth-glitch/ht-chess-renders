@@ -42,6 +42,8 @@ def plan(led, apply_moves=False):
     now = util.now()
     left = {"vidiq": cfg["quota"]["vidiq"] - L.used_today(led, "vidiq", "publish"),
             "windsor": cfg["quota"]["windsor"] - L.used_today(led, "windsor", "upload")}
+    if windsor_expired(cfg, now):
+        left["windsor"] = 0                      # trial over: vidIQ only, and no Windsor schedule-pin step
     start = dict(left)
     taken = L.taken_days(led)
     actions, moves, deferred, needs_relay = [], [], [], []
@@ -89,7 +91,8 @@ def plan(led, apply_moves=False):
                                "before": "vidiq_social_post_draft_get → if the YouTube destination's publishAt is empty, "
                                          "vidiq_social_post_draft_update {postId, publishAt} and use the new revision",
                                "record": "ap.py ledger publish {ep} --via vidiq --video <videoId>"})
-            a["steps"].append({"tool": "mcp__Windsor_ai_for_Social_Media__execute_action",
+            if not windsor_expired(cfg, now):
+                a["steps"].append({"tool": "mcp__Windsor_ai_for_Social_Media__execute_action",
                                "args": {"connector": "youtube", "account": cfg["windsor_account"], "action": "update_video_details",
                                         "params": {"video_id": "<videoId>", "privacy_status": "private", "publish_at": a["meta"]["publishAt"]}},
                                "record": "ap.py ledger set {ep} scheduled --note confirmed"})
@@ -114,9 +117,14 @@ def plan(led, apply_moves=False):
     relay_after = sorted({x for x in needs_relay if x})
     still_waiting = [e["file"] for e in cands if e["ep"] in deferred and e.get("file")]
     return {"now_kst": now.astimezone(util.KST).strftime("%Y-%m-%d %H:%M"), "quota_left": start, "quota_after": left,
-            "approval": cfg["approval"], "actions": actions, "moves": moves, "deferred": deferred,
+            "approval": cfg["approval"], "windsor_expires": cfg.get("windsor_expires"), "actions": actions, "moves": moves, "deferred": deferred,
             "relay_push": relay_after, "relay_keep_after": still_waiting, "pulse_due": sorted(due),
             "next_reset_kst": next_reset(now)}
+
+
+def windsor_expired(cfg, now):
+    exp = cfg.get("windsor_expires")
+    return bool(exp) and util.kst_day(now).isoformat() >= exp
 
 
 def next_reset(now):
@@ -135,6 +143,8 @@ def summary(p):
         L1.append(f"  MOVE {m['ep']} {m['from']} → {m['to']} (slot passed or too close)")
     if p["deferred"]:
         L1.append(f"  deferred (quota): {', '.join(p['deferred'])}")
+    if p.get("windsor_expires"):
+        L1.append(f"  Windsor trial ends {p['windsor_expires']} (after that: vidIQ only, pulse via HT SCOPE/vidIQ)")
     if p["pulse_due"]:
         L1.append(f"  pulse due (48h): {', '.join(p['pulse_due'])}")
     if not (p["actions"] or p["deferred"] or p["pulse_due"]):
