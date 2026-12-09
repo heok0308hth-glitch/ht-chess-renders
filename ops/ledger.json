@@ -347,7 +347,7 @@
    },
    "hook": "BLACK KING ON WHITE'S G1? ...HE WAS DRAGGED.",
    "cta": "CASTLE MATE OR KD2#?",
-   "state": "approved",
+   "state": "relayed",
    "history": [
     {
      "at": "2026-12-09T07:29:43Z",
@@ -362,6 +362,10 @@
      "at": "2026-12-09T07:46:19Z",
      "state": "approved",
      "note": "auto: gate PASS"
+    },
+    {
+     "at": "2026-12-09T07:47:00Z",
+     "state": "relayed"
     }
    ],
    "meta": {
