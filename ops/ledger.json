@@ -335,6 +335,25 @@
    },
    "score": 86,
    "note": "confirmed"
+  },
+  "EP09": {
+   "ep": "EP09",
+   "game": "Ed. Lasker vs Thomas, London 1912 (king hunt)",
+   "publish_date": "2026-12-15",
+   "file": "HT_Chess_EP09_Lasker_Thomas.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "question"
+   },
+   "hook": "BLACK KING ON WHITE'S G1? ...HE WAS DRAGGED.",
+   "cta": "CASTLE MATE OR KD2#?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-09T07:29:43Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [
