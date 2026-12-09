@@ -432,7 +432,7 @@
    },
    "hook": "WHITE: +8 POINTS. BLACK: MATE IN 3. ...WHITE RESIGNS.",
    "cta": "FOUND RXC3 IN TIME?",
-   "state": "approved",
+   "state": "relayed",
    "history": [
     {
      "at": "2026-12-09T14:00:57Z",
@@ -456,6 +456,10 @@
      "at": "2026-12-09T14:02:33Z",
      "state": "approved",
      "note": "countdown→top band; hook=number-contrast"
+    },
+    {
+     "at": "2026-12-09T14:04:57Z",
+     "state": "relayed"
     }
    ],
    "meta": {
