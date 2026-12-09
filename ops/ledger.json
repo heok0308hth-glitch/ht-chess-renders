@@ -347,11 +347,21 @@
    },
    "hook": "BLACK KING ON WHITE'S G1? ...HE WAS DRAGGED.",
    "cta": "CASTLE MATE OR KD2#?",
-   "state": "built",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-09T07:29:43Z",
      "state": "built"
+    },
+    {
+     "at": "2026-12-09T07:46:19Z",
+     "state": "gated",
+     "note": "PASS"
+    },
+    {
+     "at": "2026-12-09T07:46:19Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -371,6 +381,12 @@
     ],
     "categoryId": "20",
     "keyword": "king hunt"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-09T07:46:19Z",
+    "fails": [],
+    "warns": []
    }
   }
  },
