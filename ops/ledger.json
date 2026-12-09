@@ -342,14 +342,16 @@
    "publish_date": "2026-12-15",
    "file": "HT_Chess_EP09_Lasker_Thomas.mp4",
    "ids": {
-    "upload": "fef4bbcf-db71-4f6e-9b89-351cc3fd7ad6"
+    "upload": "fef4bbcf-db71-4f6e-9b89-351cc3fd7ad6",
+    "draft": "35bb7ab8-1899-47ff-a8ed-d6023af098ef",
+    "revision": "71b8fdb9"
    },
    "exp": {
     "hook": "question"
    },
    "hook": "BLACK KING ON WHITE'S G1? ...HE WAS DRAGGED.",
    "cta": "CASTLE MATE OR KD2#?",
-   "state": "uploaded",
+   "state": "drafted",
    "history": [
     {
      "at": "2026-12-09T07:29:43Z",
@@ -372,6 +374,10 @@
     {
      "at": "2026-12-09T08:02:17Z",
      "state": "uploaded"
+    },
+    {
+     "at": "2026-12-09T08:02:39Z",
+     "state": "drafted"
     }
    ],
    "meta": {
