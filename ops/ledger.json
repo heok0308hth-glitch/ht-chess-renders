@@ -254,6 +254,25 @@
    },
    "note": "hook=question",
    "score": 85
+  },
+  "EP08": {
+   "ep": "EP08",
+   "game": "R. Byrne vs Fischer, US Championship 1963",
+   "publish_date": "2026-12-14",
+   "file": "HT_Chess_EP08_Byrne_Fischer.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "number-contrast"
+   },
+   "hook": "AGE 20. 11 GAMES. 11 WINS. THIS ONE: 21 MOVES.",
+   "cta": "WOULD YOU HAVE RESIGNED?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-09T06:40:53Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [
