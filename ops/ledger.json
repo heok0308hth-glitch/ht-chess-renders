@@ -263,14 +263,15 @@
    "ids": {
     "upload": "3c96f199-0ce8-4f1c-a179-198c94de3d0d",
     "draft": "6375a12f-5889-4fa1-a5cb-646af9da86dd",
-    "revision": "82951e25"
+    "revision": "82951e25",
+    "video": "Qswaec3hrG8"
    },
    "exp": {
     "hook": "number-contrast"
    },
    "hook": "AGE 20. 11 GAMES. 11 WINS. THIS ONE: 21 MOVES.",
    "cta": "WOULD YOU HAVE RESIGNED?",
-   "state": "drafted",
+   "state": "published",
    "history": [
     {
      "at": "2026-12-09T06:40:53Z",
@@ -297,6 +298,10 @@
     {
      "at": "2026-12-09T06:59:14Z",
      "state": "drafted"
+    },
+    {
+     "at": "2026-12-09T07:00:20Z",
+     "state": "published"
     }
    ],
    "meta": {
@@ -339,6 +344,13 @@
    "via": "vidiq",
    "ep": "pre-ledger",
    "note": "vidIQ reported 1 left today; earlier upload outside ledger"
+  },
+  {
+   "at": "2026-12-09T07:00:20Z",
+   "kind": "publish",
+   "via": "vidiq",
+   "ep": "EP08",
+   "video": "Qswaec3hrG8"
   }
  ],
  "experiments": [],
