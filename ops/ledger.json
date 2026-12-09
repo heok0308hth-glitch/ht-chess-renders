@@ -432,7 +432,7 @@
    },
    "hook": "WHITE: +8 POINTS. BLACK: MATE IN 3. ...WHITE RESIGNS.",
    "cta": "FOUND RXC3 IN TIME?",
-   "state": "built",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-09T14:00:57Z",
@@ -441,6 +441,16 @@
     {
      "at": "2026-12-09T14:01:03Z",
      "state": "built"
+    },
+    {
+     "at": "2026-12-09T14:01:52Z",
+     "state": "gated",
+     "note": "PASS"
+    },
+    {
+     "at": "2026-12-09T14:01:52Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -460,6 +470,12 @@
     ],
     "categoryId": "20",
     "keyword": "rubinstein"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-09T14:01:52Z",
+    "fails": [],
+    "warns": []
    }
   }
  },
