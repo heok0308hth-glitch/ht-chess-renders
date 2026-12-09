@@ -420,6 +420,25 @@
    },
    "score": 87,
    "note": "confirmed"
+  },
+  "EP10": {
+   "ep": "EP10",
+   "game": "Rotlewi vs Rubinstein, Łódź 1907",
+   "publish_date": "2026-12-16",
+   "file": "HT_Chess_EP10_Rotlewi_Rubinstein.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "number-contrast"
+   },
+   "hook": "WHITE: +8 POINTS. BLACK: MATE IN 3. ...WHITE RESIGNS.",
+   "cta": "FOUND RXC3 IN TIME?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-09T14:00:57Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [
