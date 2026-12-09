@@ -545,7 +545,9 @@ function drawOverlay(t, M) {
     g.save(); g.translate(70, 218); g.scale(a, a); tcard(pz.line1, 0, 0, 46, INKC, PAPER, 0, 3); g.restore();
     g.save(); g.translate(70, 290); g.scale(a, a); tcard(pz.line2, 0, 0, 104, REDC, PAPER, 8); g.restore();
     let n = 0; pz.count.forEach((c, i) => { if (t >= c) n = i + 1; });
-    if (n) { const age = t - pz.count[n - 1]; const k = 1 + 0.35 * (1 - eout(clamp(age / 0.25))); g.save(); g.translate(540, 1452); g.scale(k, k); g.beginPath(); g.arc(7, 7, 88, 0, 7); g.fillStyle = INKC; g.fill(); g.beginPath(); g.arc(0, 0, 88, 0, 7); g.fillStyle = PAPER; g.fill(); g.lineWidth = 6; g.stroke(); txt(String(pz.count.length + 1 - n), 0, 6, 124, F.d, INKC, 'center', 'middle'); g.restore(); }
+    if (n) { const age = t - pz.count[n - 1]; const k = 1 + 0.35 * (1 - eout(clamp(age / 0.25))); // EP10: countdown lives in the top band beside the red line (never over the 2D board); falls back under the board if line2 is too wide
+      const w2 = tw(pz.line2, 104, F.d) + 37, top = 70 + w2 + 20 + 72 * 2 <= 1000; const cx = top ? 928 : 540, cy = top ? 351 : 1482, r = top ? 72 : 60;
+      g.save(); g.translate(cx, cy); g.scale(k, k); g.beginPath(); g.arc(6, 6, r, 0, 7); g.fillStyle = INKC; g.fill(); g.beginPath(); g.arc(0, 0, r, 0, 7); g.fillStyle = PAPER; g.fill(); g.lineWidth = 6; g.stroke(); txt(String(pz.count.length + 1 - n), 0, 5, r * 1.4, F.d, INKC, 'center', 'middle'); g.restore(); }
     if (t > pz.t0 + 0.6 && t < pz.count[0]) txt('PAUSE AND FIND IT', 540, 1468, 40, F.m, INKC, 'center', 'alphabetic', 6);
   }
   // mate stamp
