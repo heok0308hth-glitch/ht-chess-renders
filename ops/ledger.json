@@ -260,13 +260,15 @@
    "game": "R. Byrne vs Fischer, US Championship 1963",
    "publish_date": "2026-12-14",
    "file": "HT_Chess_EP08_Byrne_Fischer.mp4",
-   "ids": {},
+   "ids": {
+    "upload": "3c96f199-0ce8-4f1c-a179-198c94de3d0d"
+   },
    "exp": {
     "hook": "number-contrast"
    },
    "hook": "AGE 20. 11 GAMES. 11 WINS. THIS ONE: 21 MOVES.",
    "cta": "WOULD YOU HAVE RESIGNED?",
-   "state": "relayed",
+   "state": "uploaded",
    "history": [
     {
      "at": "2026-12-09T06:40:53Z",
@@ -285,6 +287,10 @@
     {
      "at": "2026-12-09T06:58:57Z",
      "state": "relayed"
+    },
+    {
+     "at": "2026-12-09T06:58:59Z",
+     "state": "uploaded"
     }
    ],
    "meta": {
