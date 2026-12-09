@@ -6,9 +6,9 @@ in which order — and the session just executes the list and records each resul
 
 Rules
 - Only approved episodes (or gate PASS when config.approval == 'auto') are eligible.
-- Earliest publish date first. One Short per KST day, always 09:00 KST.
+- Earliest publish date first. One Short per KST day, at config publish_hour_kst (08:00 KST since 2026-12-10).
 - Quota per Pacific day (resets 17:00 KST): vidIQ publish × config.quota.vidiq, Windsor upload × config.quota.windsor.
-- An episode whose 09:00 slot is less than 45 min away (or passed) is moved to the next free day — never published late
+- An episode whose publish slot is less than 45 min away (or passed) is moved to the next free day — never published late
   on top of another day's Short.
 - vidIQ route needs: relay URL → vidiq_video_upload → draft → publish → Windsor update_video_details (pins publish_at).
 - Windsor route: relay URL → execute_action upload_video (private + publish_at in one call)."""
@@ -138,7 +138,7 @@ def summary(p):
     if p["relay_push"]:
         L1.append(f"  relay push: {', '.join(p['relay_push'])}")
     for a in p["actions"]:
-        L1.append(f"  {a['ep']} → {a['via']} · {a['day']} 09:00 KST · {len(a['steps'])} steps · “{a['meta']['title']}”")
+        L1.append(f"  {a['ep']} → {a['via']} · {a['day']} {a['meta']['publishAt'][11:16]} KST · {len(a['steps'])} steps · “{a['meta']['title']}”")
     for m in p["moves"]:
         L1.append(f"  MOVE {m['ep']} {m['from']} → {m['to']} (slot passed or too close)")
     if p["deferred"]:
