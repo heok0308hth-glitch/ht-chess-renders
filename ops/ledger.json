@@ -427,14 +427,16 @@
    "publish_date": "2026-12-16",
    "file": "HT_Chess_EP10_Rotlewi_Rubinstein.mp4",
    "ids": {
-    "upload": "55cd2215-9422-4115-bf3a-0e44a8e12f9b"
+    "upload": "55cd2215-9422-4115-bf3a-0e44a8e12f9b",
+    "draft": "96bce1b9-2f1e-4d59-b836-79917f301217",
+    "revision": "80444cf9"
    },
    "exp": {
     "hook": "number-contrast"
    },
    "hook": "WHITE: +8 POINTS. BLACK: MATE IN 3. ...WHITE RESIGNS.",
    "cta": "FOUND RXC3 IN TIME?",
-   "state": "uploaded",
+   "state": "drafted",
    "history": [
     {
      "at": "2026-12-09T14:00:57Z",
@@ -466,6 +468,10 @@
     {
      "at": "2026-12-09T14:05:25Z",
      "state": "uploaded"
+    },
+    {
+     "at": "2026-12-09T14:05:51Z",
+     "state": "drafted"
     }
    ],
    "meta": {
