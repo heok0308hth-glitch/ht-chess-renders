@@ -344,14 +344,15 @@
    "ids": {
     "upload": "fef4bbcf-db71-4f6e-9b89-351cc3fd7ad6",
     "draft": "35bb7ab8-1899-47ff-a8ed-d6023af098ef",
-    "revision": "71b8fdb9"
+    "revision": "71b8fdb9",
+    "video": "nObbzS7Vv_o"
    },
    "exp": {
     "hook": "question"
    },
    "hook": "BLACK KING ON WHITE'S G1? ...HE WAS DRAGGED.",
    "cta": "CASTLE MATE OR KD2#?",
-   "state": "drafted",
+   "state": "published",
    "history": [
     {
      "at": "2026-12-09T07:29:43Z",
@@ -382,6 +383,10 @@
     {
      "at": "2026-12-09T08:03:08Z",
      "state": "drafted"
+    },
+    {
+     "at": "2026-12-09T08:26:16Z",
+     "state": "published"
     }
    ],
    "meta": {
@@ -432,6 +437,13 @@
    "via": "vidiq",
    "ep": "EP08",
    "video": "Qswaec3hrG8"
+  },
+  {
+   "at": "2026-12-09T08:26:16Z",
+   "kind": "publish",
+   "via": "vidiq",
+   "ep": "EP09",
+   "video": "nObbzS7Vv_o"
   }
  ],
  "experiments": [],
