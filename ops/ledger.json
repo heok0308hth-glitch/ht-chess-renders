@@ -429,14 +429,15 @@
    "ids": {
     "upload": "55cd2215-9422-4115-bf3a-0e44a8e12f9b",
     "draft": "96bce1b9-2f1e-4d59-b836-79917f301217",
-    "revision": "80444cf9"
+    "revision": "80444cf9",
+    "video": "LiOpFgFxOpE"
    },
    "exp": {
     "hook": "number-contrast"
    },
    "hook": "WHITE: +8 POINTS. BLACK: MATE IN 3. ...WHITE RESIGNS.",
    "cta": "FOUND RXC3 IN TIME?",
-   "state": "drafted",
+   "state": "published",
    "history": [
     {
      "at": "2026-12-09T14:00:57Z",
@@ -472,6 +473,10 @@
     {
      "at": "2026-12-09T14:05:51Z",
      "state": "drafted"
+    },
+    {
+     "at": "2026-12-09T14:07:07Z",
+     "state": "published"
     }
    ],
    "meta": {
@@ -530,6 +535,13 @@
    "via": "vidiq",
    "ep": "EP09",
    "video": "nObbzS7Vv_o"
+  },
+  {
+   "at": "2026-12-09T14:07:07Z",
+   "kind": "publish",
+   "via": "vidiq",
+   "ep": "EP10",
+   "video": "LiOpFgFxOpE"
   }
  ],
  "experiments": [],
