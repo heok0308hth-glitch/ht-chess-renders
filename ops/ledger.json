@@ -451,6 +451,11 @@
      "at": "2026-12-09T14:01:52Z",
      "state": "approved",
      "note": "auto: gate PASS"
+    },
+    {
+     "at": "2026-12-09T14:02:33Z",
+     "state": "approved",
+     "note": "countdown→top band; hook=number-contrast"
     }
    ],
    "meta": {
@@ -476,7 +481,9 @@
     "at": "2026-12-09T14:01:52Z",
     "fails": [],
     "warns": []
-   }
+   },
+   "score": 86,
+   "note": "countdown→top band; hook=number-contrast"
   }
  },
  "events": [
