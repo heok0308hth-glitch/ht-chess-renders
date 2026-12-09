@@ -271,7 +271,7 @@
    },
    "hook": "AGE 20. 11 GAMES. 11 WINS. THIS ONE: 21 MOVES.",
    "cta": "WOULD YOU HAVE RESIGNED?",
-   "state": "published",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-09T06:40:53Z",
@@ -302,6 +302,11 @@
     {
      "at": "2026-12-09T07:00:20Z",
      "state": "published"
+    },
+    {
+     "at": "2026-12-09T07:00:33Z",
+     "state": "scheduled",
+     "note": "confirmed"
     }
    ],
    "meta": {
@@ -327,7 +332,9 @@
     "at": "2026-12-09T06:58:03Z",
     "fails": [],
     "warns": []
-   }
+   },
+   "score": 86,
+   "note": "confirmed"
   }
  },
  "events": [
