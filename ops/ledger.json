@@ -2,7 +2,7 @@
  "version": 1,
  "config": {
   "approval": "auto",
-  "publish_hour_kst": 9,
+  "publish_hour_kst": 8,
   "quota": {
    "vidiq": 3,
    "windsor": 1
