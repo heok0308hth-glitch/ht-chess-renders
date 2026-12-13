@@ -45,7 +45,7 @@
     "at": "2026-12-08T00:00:00Z",
     "note": "legacy: manual QA before AUTOPILOT"
    },
-   "state": "scheduled",
+   "state": "live",
    "history": [
     {
      "at": "2026-12-08T10:34:37Z",
@@ -56,6 +56,17 @@
      "at": "2026-12-08T11:12:00Z",
      "state": "scheduled",
      "note": "rescheduled to 2026-12-09 09:00 KST (user: start Wed)"
+    }
+   ],
+   "metrics": [
+    {
+     "at": "2026-12-13T22:31:28Z",
+     "age_h": 119.5,
+     "src": "windsor",
+     "views": 1073,
+     "engaged": 374,
+     "subs": 0,
+     "avg_pct": 51.7
     }
    ]
   },
@@ -83,7 +94,7 @@
     "at": "2026-12-08T00:00:00Z",
     "note": "legacy: manual QA before AUTOPILOT"
    },
-   "state": "scheduled",
+   "state": "live",
    "history": [
     {
      "at": "2026-12-08T10:34:37Z",
@@ -94,6 +105,17 @@
      "at": "2026-12-08T11:12:00Z",
      "state": "scheduled",
      "note": "rescheduled to 2026-12-10 09:00 KST (user: start Wed)"
+    }
+   ],
+   "metrics": [
+    {
+     "at": "2026-12-13T22:31:28Z",
+     "age_h": 95.5,
+     "src": "windsor",
+     "views": 409,
+     "engaged": 125,
+     "subs": 0,
+     "avg_pct": 44.9
     }
    ]
   },
@@ -121,7 +143,7 @@
     "at": "2026-12-08T00:00:00Z",
     "note": "legacy: manual QA before AUTOPILOT"
    },
-   "state": "scheduled",
+   "state": "measured",
    "history": [
     {
      "at": "2026-12-08T10:34:37Z",
@@ -133,7 +155,25 @@
      "state": "scheduled",
      "note": "rescheduled to 2026-12-11 09:00 KST (user: start Wed)"
     }
-   ]
+   ],
+   "metrics": [
+    {
+     "at": "2026-12-13T22:31:28Z",
+     "age_h": 71.5,
+     "src": "windsor",
+     "views": 134,
+     "engaged": 39,
+     "subs": 0,
+     "avg_pct": 48.0
+    }
+   ],
+   "m48": {
+    "views": 134,
+    "avg_pct": 48.0,
+    "subs": 0,
+    "age_h": 71.5,
+    "engaged_pct": 29.1
+   }
   },
   "EP06": {
    "ep": "EP06",
@@ -159,7 +199,7 @@
     "at": "2026-12-08T00:00:00Z",
     "note": "legacy: manual QA before AUTOPILOT"
    },
-   "state": "scheduled",
+   "state": "measured",
    "history": [
     {
      "at": "2026-12-08T10:34:37Z",
@@ -171,7 +211,25 @@
      "state": "scheduled",
      "note": "rescheduled to 2026-12-12 09:00 KST (user: start Wed)"
     }
-   ]
+   ],
+   "metrics": [
+    {
+     "at": "2026-12-13T22:31:28Z",
+     "age_h": 47.5,
+     "src": "windsor",
+     "views": 1175,
+     "engaged": 512,
+     "subs": 1,
+     "avg_pct": 67.8
+    }
+   ],
+   "m48": {
+    "views": 1175,
+    "avg_pct": 67.8,
+    "subs": 1,
+    "age_h": 47.5,
+    "engaged_pct": 43.6
+   }
   },
   "EP07": {
    "ep": "EP07",
@@ -190,7 +248,7 @@
    },
    "hook": "WHY WOULD LASKER SACRIFICE BOTH BISHOPS?",
    "cta": "TAKE THE 2ND BISHOP?",
-   "state": "scheduled",
+   "state": "live",
    "history": [
     {
      "at": "2026-12-08T11:35:26Z",
@@ -253,7 +311,18 @@
     "warns": []
    },
    "note": "hook=question",
-   "score": 85
+   "score": 85,
+   "metrics": [
+    {
+     "at": "2026-12-13T22:31:28Z",
+     "age_h": 23.5,
+     "src": "windsor",
+     "views": 2,
+     "engaged": 2,
+     "subs": 0,
+     "avg_pct": 72.9
+    }
+   ]
   },
   "EP08": {
    "ep": "EP08",
@@ -334,7 +403,17 @@
     "warns": []
    },
    "score": 86,
-   "note": "confirmed"
+   "note": "confirmed",
+   "metrics": [
+    {
+     "at": "2026-12-13T22:31:28Z",
+     "age_h": -0.5,
+     "src": "windsor",
+     "views": 0,
+     "engaged": 0,
+     "subs": 0
+    }
+   ]
   },
   "EP09": {
    "ep": "EP09",
@@ -419,7 +498,18 @@
     "warns": []
    },
    "score": 87,
-   "note": "confirmed"
+   "note": "confirmed",
+   "metrics": [
+    {
+     "at": "2026-12-13T22:31:28Z",
+     "age_h": -24.5,
+     "src": "windsor",
+     "views": 1,
+     "engaged": 1,
+     "subs": 0,
+     "avg_pct": 91.3
+    }
+   ]
   },
   "EP10": {
    "ep": "EP10",
@@ -509,7 +599,18 @@
     "warns": []
    },
    "score": 86,
-   "note": "confirmed"
+   "note": "confirmed",
+   "metrics": [
+    {
+     "at": "2026-12-13T22:31:28Z",
+     "age_h": -48.5,
+     "src": "windsor",
+     "views": 3,
+     "engaged": 2,
+     "subs": 0,
+     "avg_pct": 58.0
+    }
+   ]
   }
  },
  "events": [
