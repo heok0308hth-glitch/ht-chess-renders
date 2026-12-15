@@ -611,6 +611,23 @@
      "avg_pct": 58.0
     }
    ]
+  },
+  "EP11": {
+   "ep": "EP11",
+   "game": "Levitsky vs Marshall, Breslau 1912 (gold coins)",
+   "publish_date": "2026-12-17",
+   "file": null,
+   "ids": {},
+   "exp": {
+    "hook": "unverified"
+   },
+   "state": "queued",
+   "history": [
+    {
+     "at": "2026-12-15T03:31:51Z",
+     "state": "queued"
+    }
+   ]
   }
  },
  "events": [
