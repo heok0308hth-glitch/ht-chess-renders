@@ -76,6 +76,16 @@
      "engaged": 247,
      "subs": 0,
      "avg_pct": 56.3
+    },
+    {
+     "at": "2026-12-15T08:24:14Z",
+     "age_h": 153.4,
+     "src": "windsor",
+     "views": 693,
+     "engaged": 247,
+     "subs": 0,
+     "likes": 2,
+     "avg_pct": 56.3
     }
    ]
   },
@@ -134,6 +144,16 @@
      "engaged": 123,
      "subs": 0,
      "avg_pct": 44.5
+    },
+    {
+     "at": "2026-12-15T08:24:14Z",
+     "age_h": 129.4,
+     "src": "windsor",
+     "views": 403,
+     "engaged": 122,
+     "subs": 0,
+     "likes": 3,
+     "avg_pct": 44.6
     }
    ]
   },
@@ -191,6 +211,16 @@
      "views": 130,
      "engaged": 38,
      "subs": 0,
+     "avg_pct": 46.3
+    },
+    {
+     "at": "2026-12-15T08:24:14Z",
+     "age_h": 105.4,
+     "src": "windsor",
+     "views": 130,
+     "engaged": 38,
+     "subs": 0,
+     "likes": 4,
      "avg_pct": 46.3
     }
    ],
@@ -256,6 +286,16 @@
      "views": 1268,
      "engaged": 544,
      "subs": 1,
+     "avg_pct": 68.0
+    },
+    {
+     "at": "2026-12-15T08:24:14Z",
+     "age_h": 81.4,
+     "src": "windsor",
+     "views": 1268,
+     "engaged": 544,
+     "subs": 1,
+     "likes": 10,
      "avg_pct": 68.0
     }
    ],
@@ -366,6 +406,16 @@
      "engaged": 415,
      "subs": 1,
      "avg_pct": 66.9
+    },
+    {
+     "at": "2026-12-15T08:24:14Z",
+     "age_h": 57.4,
+     "src": "windsor",
+     "views": 1083,
+     "engaged": 415,
+     "subs": 1,
+     "likes": 8,
+     "avg_pct": 66.9
     }
    ],
    "m48": {
@@ -392,7 +442,7 @@
    },
    "hook": "AGE 20. 11 GAMES. 11 WINS. THIS ONE: 21 MOVES.",
    "cta": "WOULD YOU HAVE RESIGNED?",
-   "state": "scheduled",
+   "state": "live",
    "history": [
     {
      "at": "2026-12-09T06:40:53Z",
@@ -464,6 +514,16 @@
      "views": 0,
      "engaged": 0,
      "subs": 0
+    },
+    {
+     "at": "2026-12-15T08:24:14Z",
+     "age_h": 33.4,
+     "src": "windsor",
+     "views": 1,
+     "engaged": 1,
+     "subs": 0,
+     "likes": 1,
+     "avg_pct": 97.7
     }
    ]
   },
@@ -483,7 +543,7 @@
    },
    "hook": "BLACK KING ON WHITE'S G1? ...HE WAS DRAGGED.",
    "cta": "CASTLE MATE OR KD2#?",
-   "state": "scheduled",
+   "state": "live",
    "history": [
     {
      "at": "2026-12-09T07:29:43Z",
@@ -560,6 +620,16 @@
      "engaged": 1,
      "subs": 0,
      "avg_pct": 91.3
+    },
+    {
+     "at": "2026-12-15T08:24:14Z",
+     "age_h": 9.4,
+     "src": "windsor",
+     "views": 2,
+     "engaged": 2,
+     "subs": 0,
+     "likes": 1,
+     "avg_pct": 92.7
     }
    ]
   },
@@ -660,6 +730,16 @@
      "views": 3,
      "engaged": 2,
      "subs": 0,
+     "avg_pct": 58.0
+    },
+    {
+     "at": "2026-12-15T08:24:14Z",
+     "age_h": -14.6,
+     "src": "windsor",
+     "views": 3,
+     "engaged": 2,
+     "subs": 0,
+     "likes": 1,
      "avg_pct": 58.0
     }
    ]
