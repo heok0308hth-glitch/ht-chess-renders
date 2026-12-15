@@ -726,6 +726,25 @@
     "categoryId": "20"
    },
    "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
+  },
+  "EP15": {
+   "ep": "EP15",
+   "game": "Carlsen vs Ernst, Wijk aan Zee 2004",
+   "publish_date": "2026-12-21",
+   "file": "HT_Chess_EP15_Carlsen_Ernst.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "question"
+   },
+   "hook": "MAGNUS IS 13. WHY GIVE UP THE ROOK?",
+   "cta": "WHICH SAC DID YOU MISS?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-15T03:57:26Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [
