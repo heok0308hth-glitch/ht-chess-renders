@@ -679,22 +679,31 @@
    "game": "Deep Blue vs Kasparov, Game 6, 1997",
    "publish_date": "2026-12-19",
    "file": null,
-   "ids": {},
+   "ids": {
+    "video": "zcv2ZCT0Knk",
+    "draft": "a7dcb9e6-e457-4492-b5f5-53cd64e45f77"
+   },
    "exp": {
     "hook": "unverified"
    },
-   "state": "queued",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-15T03:32:10Z",
      "state": "queued"
+    },
+    {
+     "at": "2026-12-15T03:32:15Z",
+     "state": "scheduled",
+     "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
     }
    ],
    "meta": {
     "title": "Deep Blue vs Kasparov: The 19-Move Game That Shocked Chess",
     "description": "Deep Blue vs Kasparov, 1997, Game 6: Deep Blue vs Garry Kasparov\nDate: May 11, 1997 · New York (IBM rematch, Game 6)\nOpening: Caro-Kann Defense, Steinitz Variation (B17) · White wins in 19 moves\n\nWould you have taken the knight on e6, or trusted the machine less?\n\n#shorts #chess #deepblue",
     "categoryId": "20"
-   }
+   },
+   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
   }
  },
  "events": [
