@@ -743,7 +743,7 @@
    },
    "hook": "MAGNUS IS 13. WHY GIVE UP THE ROOK?",
    "cta": "WHICH SAC DID YOU MISS?",
-   "state": "published",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-15T03:57:26Z",
@@ -784,6 +784,11 @@
     {
      "at": "2026-12-15T04:11:29Z",
      "state": "published"
+    },
+    {
+     "at": "2026-12-15T04:11:54Z",
+     "state": "scheduled",
+     "note": "confirmed"
     }
    ],
    "meta": {
@@ -810,7 +815,8 @@
     "fails": [],
     "warns": []
    },
-   "score": 87
+   "score": 87,
+   "note": "confirmed"
   }
  },
  "events": [
