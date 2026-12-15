@@ -704,6 +704,23 @@
     "categoryId": "20"
    },
    "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
+  },
+  "EP14": {
+   "ep": "EP14",
+   "game": "Torre vs Em. Lasker, Moscow 1925 (windmill)",
+   "publish_date": "2026-12-20",
+   "file": null,
+   "ids": {},
+   "exp": {
+    "hook": "unverified"
+   },
+   "state": "queued",
+   "history": [
+    {
+     "at": "2026-12-15T03:32:20Z",
+     "state": "queued"
+    }
+   ]
   }
  },
  "events": [
