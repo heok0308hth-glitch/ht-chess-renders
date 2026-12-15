@@ -673,6 +673,23 @@
     "categoryId": "20"
    },
    "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
+  },
+  "EP13": {
+   "ep": "EP13",
+   "game": "Deep Blue vs Kasparov, Game 6, 1997",
+   "publish_date": "2026-12-19",
+   "file": null,
+   "ids": {},
+   "exp": {
+    "hook": "unverified"
+   },
+   "state": "queued",
+   "history": [
+    {
+     "at": "2026-12-15T03:32:10Z",
+     "state": "queued"
+    }
+   ]
   }
  },
  "events": [
