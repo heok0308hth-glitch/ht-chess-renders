@@ -67,6 +67,15 @@
      "engaged": 374,
      "subs": 0,
      "avg_pct": 51.7
+    },
+    {
+     "at": "2026-12-15T04:11:56Z",
+     "age_h": 149.2,
+     "src": "windsor",
+     "views": 694,
+     "engaged": 247,
+     "subs": 0,
+     "avg_pct": 56.3
     }
    ]
   },
@@ -116,6 +125,15 @@
      "engaged": 125,
      "subs": 0,
      "avg_pct": 44.9
+    },
+    {
+     "at": "2026-12-15T04:11:56Z",
+     "age_h": 125.2,
+     "src": "windsor",
+     "views": 407,
+     "engaged": 123,
+     "subs": 0,
+     "avg_pct": 44.5
     }
    ]
   },
@@ -165,6 +183,15 @@
      "engaged": 39,
      "subs": 0,
      "avg_pct": 48.0
+    },
+    {
+     "at": "2026-12-15T04:11:56Z",
+     "age_h": 101.2,
+     "src": "windsor",
+     "views": 130,
+     "engaged": 38,
+     "subs": 0,
+     "avg_pct": 46.3
     }
    ],
    "m48": {
@@ -221,6 +248,15 @@
      "engaged": 512,
      "subs": 1,
      "avg_pct": 67.8
+    },
+    {
+     "at": "2026-12-15T04:11:56Z",
+     "age_h": 77.2,
+     "src": "windsor",
+     "views": 1268,
+     "engaged": 544,
+     "subs": 1,
+     "avg_pct": 68.0
     }
    ],
    "m48": {
@@ -248,7 +284,7 @@
    },
    "hook": "WHY WOULD LASKER SACRIFICE BOTH BISHOPS?",
    "cta": "TAKE THE 2ND BISHOP?",
-   "state": "live",
+   "state": "measured",
    "history": [
     {
      "at": "2026-12-08T11:35:26Z",
@@ -321,8 +357,24 @@
      "engaged": 2,
      "subs": 0,
      "avg_pct": 72.9
+    },
+    {
+     "at": "2026-12-15T04:11:56Z",
+     "age_h": 53.2,
+     "src": "windsor",
+     "views": 1083,
+     "engaged": 415,
+     "subs": 1,
+     "avg_pct": 66.9
     }
-   ]
+   ],
+   "m48": {
+    "views": 1083,
+    "avg_pct": 66.9,
+    "subs": 1,
+    "age_h": 53.2,
+    "engaged_pct": 38.3
+   }
   },
   "EP08": {
    "ep": "EP08",
