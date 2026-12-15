@@ -738,11 +738,21 @@
    },
    "hook": "MAGNUS IS 13. WHY GIVE UP THE ROOK?",
    "cta": "WHICH SAC DID YOU MISS?",
-   "state": "built",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-15T03:57:26Z",
      "state": "built"
+    },
+    {
+     "at": "2026-12-15T03:58:32Z",
+     "state": "gated",
+     "note": "PASS"
+    },
+    {
+     "at": "2026-12-15T03:58:32Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -762,6 +772,12 @@
     ],
     "categoryId": "20",
     "keyword": "magnus carlsen"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-15T03:58:31Z",
+    "fails": [],
+    "warns": []
    }
   }
  },
