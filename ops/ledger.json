@@ -689,7 +689,12 @@
      "at": "2026-12-15T03:32:10Z",
      "state": "queued"
     }
-   ]
+   ],
+   "meta": {
+    "title": "Deep Blue vs Kasparov: The 19-Move Game That Shocked Chess",
+    "description": "Deep Blue vs Kasparov, 1997, Game 6: Deep Blue vs Garry Kasparov\nDate: May 11, 1997 · New York (IBM rematch, Game 6)\nOpening: Caro-Kann Defense, Steinitz Variation (B17) · White wins in 19 moves\n\nWould you have taken the knight on e6, or trusted the machine less?\n\n#shorts #chess #deepblue",
+    "categoryId": "20"
+   }
   }
  },
  "events": [
