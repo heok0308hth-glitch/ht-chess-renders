@@ -642,6 +642,23 @@
     "categoryId": "20"
    },
    "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
+  },
+  "EP12": {
+   "ep": "EP12",
+   "game": "Polugaevsky vs Nezhmetdinov, Sochi 1958",
+   "publish_date": "2026-12-18",
+   "file": null,
+   "ids": {},
+   "exp": {
+    "hook": "unverified"
+   },
+   "state": "queued",
+   "history": [
+    {
+     "at": "2026-12-15T03:32:01Z",
+     "state": "queued"
+    }
+   ]
   }
  },
  "events": [
