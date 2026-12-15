@@ -617,22 +617,31 @@
    "game": "Levitsky vs Marshall, Breslau 1912 (gold coins)",
    "publish_date": "2026-12-17",
    "file": null,
-   "ids": {},
+   "ids": {
+    "video": "tA6nxnf_hu4",
+    "draft": "d24630e5-e99f-42f4-afe7-633ea445e8c2"
+   },
    "exp": {
     "hook": "unverified"
    },
-   "state": "queued",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-15T03:31:51Z",
      "state": "queued"
+    },
+    {
+     "at": "2026-12-15T03:31:56Z",
+     "state": "scheduled",
+     "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
     }
    ],
    "meta": {
     "title": "Gold Coins Game: Frank Marshall's Only Winning Move",
     "description": "The Gold Coins Game: Stepan Levitsky vs Frank Marshall\nDate: July 20, 1912 · Breslau (DSB Congress)\nOpening: French Defense (C10) · Black wins in 23 moves\n\nAfter 23...Qg3, every capture loses. Could you find a save for White?\n\n#shorts #chess #frankmarshall",
     "categoryId": "20"
-   }
+   },
+   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
   }
  },
  "events": [
