@@ -621,9 +621,7 @@
     "video": "tA6nxnf_hu4",
     "draft": "d24630e5-e99f-42f4-afe7-633ea445e8c2"
    },
-   "exp": {
-    "hook": "unverified"
-   },
+   "exp": {},
    "state": "scheduled",
    "history": [
     {
@@ -652,9 +650,7 @@
     "video": "yAzTpnkyCKI",
     "draft": "88d4f642-a3f9-401a-8c52-d0e87bbb6a07"
    },
-   "exp": {
-    "hook": "unverified"
-   },
+   "exp": {},
    "state": "scheduled",
    "history": [
     {
@@ -683,9 +679,7 @@
     "video": "zcv2ZCT0Knk",
     "draft": "a7dcb9e6-e457-4492-b5f5-53cd64e45f77"
    },
-   "exp": {
-    "hook": "unverified"
-   },
+   "exp": {},
    "state": "scheduled",
    "history": [
     {
@@ -713,9 +707,7 @@
    "ids": {
     "video": "vYuBdxgsQ4A"
    },
-   "exp": {
-    "hook": "unverified"
-   },
+   "exp": {},
    "state": "scheduled",
    "history": [
     {
