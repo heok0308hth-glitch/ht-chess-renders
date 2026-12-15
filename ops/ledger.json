@@ -648,22 +648,31 @@
    "game": "Polugaevsky vs Nezhmetdinov, Sochi 1958",
    "publish_date": "2026-12-18",
    "file": null,
-   "ids": {},
+   "ids": {
+    "video": "yAzTpnkyCKI",
+    "draft": "88d4f642-a3f9-401a-8c52-d0e87bbb6a07"
+   },
    "exp": {
     "hook": "unverified"
    },
-   "state": "queued",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-15T03:32:01Z",
      "state": "queued"
+    },
+    {
+     "at": "2026-12-15T03:32:05Z",
+     "state": "scheduled",
+     "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
     }
    ],
    "meta": {
     "title": "Nezhmetdinov Gave His Queen, Then Hunted the King",
     "description": "Nezhmetdinov's Immortal: Lev Polugaevsky vs Rashid Nezhmetdinov\nDate: 1958 · Sochi (RSFSR Championship)\nOpening: Old Indian Defense (A53) · Black wins in 33 moves\n\nWould you give up your queen on move 24 to chase the king across the board?\n\n#shorts #chess #nezhmetdinov",
     "categoryId": "20"
-   }
+   },
+   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
   }
  },
  "events": [
