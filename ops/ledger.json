@@ -738,7 +738,7 @@
    },
    "hook": "MAGNUS IS 13. WHY GIVE UP THE ROOK?",
    "cta": "WHICH SAC DID YOU MISS?",
-   "state": "approved",
+   "state": "relayed",
    "history": [
     {
      "at": "2026-12-15T03:57:26Z",
@@ -763,6 +763,10 @@
      "at": "2026-12-15T04:10:14Z",
      "state": "approved",
      "note": "auto: gate PASS"
+    },
+    {
+     "at": "2026-12-15T04:10:45Z",
+     "state": "relayed"
     }
    ],
    "meta": {
