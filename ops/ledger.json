@@ -891,7 +891,8 @@
   {
    "n": 14,
    "game": "Deep Blue vs Kasparov, Game 6, 1997",
-   "status": "todo"
+   "status": "used",
+   "ep": "EP13"
   },
   {
    "n": 15,
