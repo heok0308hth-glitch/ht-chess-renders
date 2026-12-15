@@ -732,13 +732,15 @@
    "game": "Carlsen vs Ernst, Wijk aan Zee 2004",
    "publish_date": "2026-12-21",
    "file": "HT_Chess_EP15_Carlsen_Ernst.mp4",
-   "ids": {},
+   "ids": {
+    "upload": "21bb3a07-0cee-4a1f-960f-e2afc986c4e6"
+   },
    "exp": {
     "hook": "question"
    },
    "hook": "MAGNUS IS 13. WHY GIVE UP THE ROOK?",
    "cta": "WHICH SAC DID YOU MISS?",
-   "state": "relayed",
+   "state": "uploaded",
    "history": [
     {
      "at": "2026-12-15T03:57:26Z",
@@ -767,6 +769,10 @@
     {
      "at": "2026-12-15T04:10:45Z",
      "state": "relayed"
+    },
+    {
+     "at": "2026-12-15T04:10:47Z",
+     "state": "uploaded"
     }
    ],
    "meta": {
