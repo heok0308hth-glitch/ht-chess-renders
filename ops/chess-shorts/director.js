@@ -409,7 +409,10 @@ function wp(v) { if (Math.abs(v) >= 50) return v > 0 ? 1 : 0; return 1 / (1 + Ma
 function evalAt(t) { let v = SPEC.eval0, lbl = SPEC.evalLabel0, prev = v, tt = 0; for (const pl of SPEC.plies) { if (pl.t > 0 && t >= pl.t) { prev = v; v = pl.eval; lbl = pl.evalLabel; tt = pl.t; } } const u = clamp((t - tt) / 0.35); return { v: lerp(prev, v, eout(u)), lbl }; }
 function speedLines(cx, cy, amt, seed) { g.save(); g.strokeStyle = INKC; g.lineCap = 'round'; for (let i = 0; i < 48; i++) { const a = hash(seed + i) * Math.PI * 2; const r0 = 360 + hash(seed + i * 2) * 240; const len = (300 + hash(i * 5 + seed) * 520) * amt; g.lineWidth = 2 + hash(i * 9) * 5; g.beginPath(); g.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0); g.lineTo(cx + Math.cos(a) * (r0 + len), cy + Math.sin(a) * (r0 + len)); g.stroke(); } g.restore(); }
 function stamp(s, x, y, size, color, rot, k) { g.save(); g.translate(x, y); g.rotate(rot); g.scale(k, k); const w = tw(s, size, F.d) + size * 0.5, h = size * 1.12; g.fillStyle = INKC; g.fillRect(-w / 2 + 12, -h / 2 + 12, w, h); g.fillStyle = color; g.fillRect(-w / 2, -h / 2, w, h); g.lineWidth = 7; g.strokeStyle = INKC; g.strokeRect(-w / 2, -h / 2, w, h); txt(s, 0, size * 0.36, size, F.d, PAPER, 'center'); g.restore(); }
-function isCardPly(pl) { return pl.card || pl.cls === 'inaccuracy' || pl.cls === 'mistake'; }
+// EP15: plain moves in the 3D main section get their own plain card, so an annotated card never stays up over later moves
+function isPlain3D(pl) { const S = SPEC; return !pl.card && pl.cls === 'none' && pl.t > (S.ff ? S.ff.t1 : 0) && pl.t < (S.ff2 ? S.ff2.t0 : S.endCard.t0); }
+function isCardPly(pl) { return pl.card || pl.cls === 'inaccuracy' || pl.cls === 'mistake' || isPlain3D(pl); }
+function cardNote(pl) { return isPlain3D(pl) ? '' : pl.note; }
 function cardStart(pl) { return pl.ply === SPEC.climax ? pl.t - pl.d : pl.t; }
 
 // ---------------------------------------------------------------- READABLE 2D (since EP06)
@@ -513,11 +516,11 @@ function drawOverlay(t, M) {
     const inFF = (sp.ff && cur.t <= sp.ff.t1) || (sp.ff2 && cur.t >= sp.ff2.t0 && !cur.mate); const endT = Math.min(next ? cardStart(next) - 0.02 : 99, inFF ? cur.t + 0.95 : 99, (sp.ff2 && cur.t < sp.ff2.t0) ? sp.ff2.t0 + 0.2 : 99);
     if (t < endT) {
       const age = t - cardStart(cur); const C = CLS[cur.cls] || CLS.none; const fm = flatMate && cur.mate; const k = fm ? 0.55 : inFF ? 0.6 : 1; const pop = eback(clamp(age / 0.2)); const y = fm ? 1394 : inFF ? 1388 : 404;
-      let xk = 70; if (inFF || fm) { const lab0 = [C.label, cur.note].filter(Boolean).join('  ·  '); xk = 540 - Math.max(tw(cur.label, 150, F.d) + (cur.sym ? tw(cur.sym, 150, F.d) + 26 : 0) + 64, tw(lab0, 38, F.n, 2) + 44) * k / 2; }
+      let xk = 70; if (inFF || fm) { const lab0 = [C.label, cardNote(cur)].filter(Boolean).join('  ·  '); xk = 540 - Math.max(tw(cur.label, 150, F.d) + (cur.sym ? tw(cur.sym, 150, F.d) + 26 : 0) + 64, tw(lab0, 38, F.n, 2) + 44) * k / 2; }
       g.save(); g.translate(xk, y); g.scale(k * (0.75 + 0.25 * pop), k * (0.75 + 0.25 * pop)); g.globalAlpha = clamp(age / 0.08);
       let sz = 150; const symW = s => s ? tw(cur.sym, s, F.d) + 26 : 0; while (tw(cur.label, sz, F.d) + symW(sz) + 64 > 940 / k && sz > 90) sz -= 6;
       const sanW = tw(cur.label, sz, F.d); const w = sanW + symW(sz) + 64; card(0, 0, w, sz * 1.24); txt(cur.label, 30, sz * 1.07, sz, F.d, INKC); if (cur.sym) txt(cur.sym, 30 + sanW + 22, sz * 1.07, sz, F.d, C.c);
-      const lab = [C.label, cur.note].filter(Boolean).join('  ·  ');
+      const lab = [C.label, cardNote(cur)].filter(Boolean).join('  ·  ');
       if (lab && !fm) { const lw = tw(lab, 38, F.n, 2) + 44; g.fillStyle = C.fill ? C.c : INKC; g.fillRect(0, sz * 1.24 + 14, lw, 56); txt(lab, 22, sz * 1.24 + 56, 38, F.n, PAPER, 'left', 'alphabetic', 2); }
       g.restore(); cardRect = [xk, y, xk + w * k, y + (sz * 1.24 + 74) * k];
     }
