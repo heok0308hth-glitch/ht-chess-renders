@@ -86,6 +86,16 @@
      "subs": 0,
      "likes": 2,
      "avg_pct": 56.3
+    },
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": 177.4,
+     "src": "windsor",
+     "views": 2,
+     "engaged": 1,
+     "subs": 0,
+     "likes": 0,
+     "avg_pct": 16.5
     }
    ]
   },
@@ -154,6 +164,16 @@
      "subs": 0,
      "likes": 3,
      "avg_pct": 44.6
+    },
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": 153.4,
+     "src": "windsor",
+     "views": 263,
+     "engaged": 81,
+     "subs": 0,
+     "likes": 2,
+     "avg_pct": 53.7
     }
    ]
   },
@@ -221,6 +241,16 @@
      "engaged": 38,
      "subs": 0,
      "likes": 4,
+     "avg_pct": 46.3
+    },
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": 129.4,
+     "src": "windsor",
+     "views": 130,
+     "engaged": 38,
+     "subs": 0,
+     "likes": 3,
      "avg_pct": 46.3
     }
    ],
@@ -297,6 +327,16 @@
      "subs": 1,
      "likes": 10,
      "avg_pct": 68.0
+    },
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": 105.4,
+     "src": "windsor",
+     "views": 1274,
+     "engaged": 548,
+     "subs": 1,
+     "likes": 9,
+     "avg_pct": 67.9
     }
    ],
    "m48": {
@@ -416,6 +456,16 @@
      "subs": 1,
      "likes": 8,
      "avg_pct": 66.9
+    },
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": 81.4,
+     "src": "windsor",
+     "views": 1234,
+     "engaged": 466,
+     "subs": 1,
+     "likes": 7,
+     "avg_pct": 68.1
     }
    ],
    "m48": {
@@ -442,7 +492,7 @@
    },
    "hook": "AGE 20. 11 GAMES. 11 WINS. THIS ONE: 21 MOVES.",
    "cta": "WOULD YOU HAVE RESIGNED?",
-   "state": "live",
+   "state": "measured",
    "history": [
     {
      "at": "2026-12-09T06:40:53Z",
@@ -524,8 +574,26 @@
      "subs": 0,
      "likes": 1,
      "avg_pct": 97.7
+    },
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": 57.4,
+     "src": "windsor",
+     "views": 321,
+     "engaged": 108,
+     "subs": 0,
+     "likes": 0,
+     "avg_pct": 50.3
     }
-   ]
+   ],
+   "m48": {
+    "views": 321,
+    "avg_pct": 50.3,
+    "subs": 0,
+    "age_h": 57.4,
+    "engaged_pct": 33.6,
+    "like_pct": 0.0
+   }
   },
   "EP09": {
    "ep": "EP09",
@@ -630,6 +698,16 @@
      "subs": 0,
      "likes": 1,
      "avg_pct": 92.7
+    },
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": 33.4,
+     "src": "windsor",
+     "views": 1,
+     "engaged": 1,
+     "subs": 0,
+     "likes": 0,
+     "avg_pct": 94.0
     }
    ]
   },
@@ -649,7 +727,7 @@
    },
    "hook": "WHITE: +8 POINTS. BLACK: MATE IN 3. ...WHITE RESIGNS.",
    "cta": "FOUND RXC3 IN TIME?",
-   "state": "scheduled",
+   "state": "live",
    "history": [
     {
      "at": "2026-12-09T14:00:57Z",
@@ -741,6 +819,15 @@
      "subs": 0,
      "likes": 1,
      "avg_pct": 58.0
+    },
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": 9.4,
+     "src": "windsor",
+     "views": 0,
+     "engaged": 0,
+     "subs": 0,
+     "likes": 0
     }
    ]
   },
@@ -771,7 +858,19 @@
     "description": "The Gold Coins Game: Stepan Levitsky vs Frank Marshall\nDate: July 20, 1912 · Breslau (DSB Congress)\nOpening: French Defense (C10) · Black wins in 23 moves\n\nAfter 23...Qg3, every capture loses. Could you find a save for White?\n\n#shorts #chess #frankmarshall",
     "categoryId": "20"
    },
-   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
+   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인",
+   "metrics": [
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": -14.6,
+     "src": "windsor",
+     "views": 1,
+     "engaged": 1,
+     "subs": 0,
+     "likes": 1,
+     "avg_pct": 89.7
+    }
+   ]
   },
   "EP12": {
    "ep": "EP12",
@@ -800,7 +899,19 @@
     "description": "Nezhmetdinov's Immortal: Lev Polugaevsky vs Rashid Nezhmetdinov\nDate: 1958 · Sochi (RSFSR Championship)\nOpening: Old Indian Defense (A53) · Black wins in 33 moves\n\nWould you give up your queen on move 24 to chase the king across the board?\n\n#shorts #chess #nezhmetdinov",
     "categoryId": "20"
    },
-   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
+   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인",
+   "metrics": [
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": -38.6,
+     "src": "windsor",
+     "views": 2,
+     "engaged": 1,
+     "subs": 0,
+     "likes": 1,
+     "avg_pct": 99.7
+    }
+   ]
   },
   "EP13": {
    "ep": "EP13",
@@ -829,7 +940,19 @@
     "description": "Deep Blue vs Kasparov, 1997, Game 6: Deep Blue vs Garry Kasparov\nDate: May 11, 1997 · New York (IBM rematch, Game 6)\nOpening: Caro-Kann Defense, Steinitz Variation (B17) · White wins in 19 moves\n\nWould you have taken the knight on e6, or trusted the machine less?\n\n#shorts #chess #deepblue",
     "categoryId": "20"
    },
-   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
+   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인",
+   "metrics": [
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": -62.6,
+     "src": "windsor",
+     "views": 1,
+     "engaged": 1,
+     "subs": 0,
+     "likes": 1,
+     "avg_pct": 90.6
+    }
+   ]
   },
   "EP14": {
    "ep": "EP14",
@@ -857,7 +980,19 @@
     "description": "Torre's Windmill: Carlos Torre vs Emanuel Lasker\nDate: 1925 · Moscow (Moscow International, round 12)\nOpening: Torre Attack (A46) · White wins in 43 moves\n\nHave you ever seen a windmill like this in your own games?\n\n#shorts #chess #windmill",
     "categoryId": "20"
    },
-   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인"
+   "note": "backfill 12-15: YouTube/Windsor 예약 기록으로 복구, gate·훅 미확인",
+   "metrics": [
+    {
+     "at": "2026-12-16T08:24:23Z",
+     "age_h": -86.6,
+     "src": "windsor",
+     "views": 2,
+     "engaged": 2,
+     "subs": 0,
+     "likes": 1,
+     "avg_pct": 57.3
+    }
+   ]
   },
   "EP15": {
    "ep": "EP15",
