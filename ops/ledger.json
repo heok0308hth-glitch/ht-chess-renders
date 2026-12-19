@@ -1084,6 +1084,25 @@
    },
    "score": 87,
    "note": "confirmed"
+  },
+  "EP16": {
+   "ep": "EP16",
+   "game": "Steinitz vs von Bardeleben, Hastings 1895",
+   "publish_date": "2026-12-22",
+   "file": "HT_Chess_EP16_Steinitz_Bardeleben.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "number-contrast"
+   },
+   "hook": "1 ROOK. 4 CHECKS. / NOBODY CAN TAKE IT / SO HE LEFT.",
+   "cta": "WOULD YOU HAVE LEFT TOO?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-19T13:54:52Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [
