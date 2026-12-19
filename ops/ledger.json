@@ -1132,6 +1132,11 @@
     {
      "at": "2026-12-19T14:09:55Z",
      "state": "scheduled"
+    },
+    {
+     "at": "2026-12-19T14:10:02Z",
+     "state": "scheduled",
+     "note": "confirmed"
     }
    ],
    "meta": {
@@ -1156,7 +1161,9 @@
     "at": "2026-12-19T13:56:53Z",
     "fails": [],
     "warns": []
-   }
+   },
+   "score": 87,
+   "note": "confirmed"
   }
  },
  "events": [
