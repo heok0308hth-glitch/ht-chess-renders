@@ -1091,14 +1091,16 @@
    "publish_date": "2026-12-22",
    "file": "HT_Chess_EP16_Steinitz_Bardeleben.mp4",
    "ids": {
-    "upload": "a4572ee4-84fc-4ab5-9b85-a43161c7b4b6"
+    "upload": "a4572ee4-84fc-4ab5-9b85-a43161c7b4b6",
+    "draft": "89b56133-2412-4589-b41a-523fb22286fd",
+    "revision": "36c4853a"
    },
    "exp": {
     "hook": "number-contrast"
    },
    "hook": "1 ROOK. 4 CHECKS. / NOBODY CAN TAKE IT / SO HE LEFT.",
    "cta": "WOULD YOU HAVE LEFT TOO?",
-   "state": "uploaded",
+   "state": "drafted",
    "history": [
     {
      "at": "2026-12-19T13:54:52Z",
@@ -1121,6 +1123,10 @@
     {
      "at": "2026-12-19T13:57:36Z",
      "state": "uploaded"
+    },
+    {
+     "at": "2026-12-19T13:57:38Z",
+     "state": "drafted"
     }
    ],
    "meta": {
