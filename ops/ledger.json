@@ -1093,14 +1093,15 @@
    "ids": {
     "upload": "a4572ee4-84fc-4ab5-9b85-a43161c7b4b6",
     "draft": "89b56133-2412-4589-b41a-523fb22286fd",
-    "revision": "36c4853a"
+    "revision": "36c4853a",
+    "video": "Mcrjwez3pKk"
    },
    "exp": {
     "hook": "number-contrast"
    },
    "hook": "1 ROOK. 4 CHECKS. / NOBODY CAN TAKE IT / SO HE LEFT.",
    "cta": "WOULD YOU HAVE LEFT TOO?",
-   "state": "drafted",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-19T13:54:52Z",
@@ -1127,6 +1128,10 @@
     {
      "at": "2026-12-19T13:57:38Z",
      "state": "drafted"
+    },
+    {
+     "at": "2026-12-19T14:09:55Z",
+     "state": "scheduled"
     }
    ],
    "meta": {
@@ -1196,6 +1201,13 @@
    "via": "vidiq",
    "ep": "EP15",
    "video": "3dSh2hxMN90"
+  },
+  {
+   "at": "2026-12-19T14:09:55Z",
+   "kind": "publish",
+   "via": "vidiq",
+   "ep": "EP16",
+   "video": "Mcrjwez3pKk"
   }
  ],
  "experiments": [],
