@@ -1,0 +1,8 @@
+{ "pgn": "game.pgn", "file": "HT_Chess_EP16_Steinitz_Bardeleben", "title": "HE WALKED OUT",
+  "sub": "STEINITZ vs VON BARDELEBEN · HASTINGS 1895", "credit": "HT CHESS · HEO TAEHYEOK",
+  "climax": 43, "startState": 26, "first3D": 39,
+  "ann": { "33": { "cls": "great", "note": "PAWN SACRIFICE" }, "34": { "cls": "none" },
+           "43": { "cls": "brilliant", "note": "THE ROOK NOBODY CAN TAKE" },
+           "44": { "cls": "none" }, "47": { "cls": "great", "note": "STILL UNTOUCHABLE" }, "48": { "cls": "none" } },
+  "hook": { "lines": ["1 ROOK. 4 CHECKS.", "NOBODY CAN TAKE IT", "SO HE LEFT."] },
+  "cta": "WOULD YOU HAVE LEFT TOO?" }

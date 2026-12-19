@@ -1,0 +1,13 @@
+{
+  "name": "ht-chess-shorts",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PGN -> halftone 2D/3D chess Short pipeline (HT style)",
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "playwright": "^1.65.0",
+    "stockfish": "16.0.0",
+    "three": "0.170.0"
+  }
+}

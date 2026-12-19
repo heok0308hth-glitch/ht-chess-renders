@@ -1,0 +1,37 @@
+name: render-short
+on:
+  push:
+    branches: ['render-ep*']
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: deps
+        env: { PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1' }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q numpy scipy pillow chess
+          cd scripts && npm install --silent
+      - name: render
+        run: |
+          export CHROME_PATH=$(command -v google-chrome || command -v chromium)
+          echo "chrome: $CHROME_PATH"; nproc
+          EP=$(ls -d episodes/ep* | head -1)
+          cd scripts
+          python3 make.py ../$EP --stage stills
+          python3 make.py ../$EP --backend local 2>&1 | tail -40
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out
+          path: |
+            episodes/*/build/*.mp4
+            episodes/*/build/*.jpg
+            episodes/*/build/*.wav
+            episodes/*/build/spec.json
+          if-no-files-found: warn
+          retention-days: 7
