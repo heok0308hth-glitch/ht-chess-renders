@@ -1096,7 +1096,7 @@
    },
    "hook": "1 ROOK. 4 CHECKS. / NOBODY CAN TAKE IT / SO HE LEFT.",
    "cta": "WOULD YOU HAVE LEFT TOO?",
-   "state": "gated",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-19T13:54:52Z",
@@ -1106,6 +1106,11 @@
      "at": "2026-12-19T13:56:03Z",
      "state": "gated",
      "note": "WARN"
+    },
+    {
+     "at": "2026-12-19T13:56:54Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -1126,12 +1131,10 @@
     "categoryId": "20"
    },
    "gate": {
-    "verdict": "WARN",
-    "at": "2026-12-19T13:55:59Z",
+    "verdict": "PASS",
+    "at": "2026-12-19T13:56:53Z",
     "fails": [],
-    "warns": [
-     "tesseract missing — safe zones not checked"
-    ]
+    "warns": []
    }
   }
  },
