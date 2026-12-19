@@ -2,6 +2,8 @@ name: render-short
 on:
   push:
     branches: ['render-ep*']
+permissions:
+  contents: write
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -24,6 +26,13 @@ jobs:
           cd scripts
           python3 make.py ../$EP --stage stills
           python3 make.py ../$EP --backend local 2>&1 | tail -40
+      - name: push outputs to git
+        if: always()
+        run: |
+          B=${GITHUB_REF_NAME}-out
+          mkdir -p /tmp/out && cp episodes/*/build/*.mp4 episodes/*/build/*.jpg episodes/*/build/spec.json /tmp/out/ 2>/dev/null || true
+          cd /tmp/out && git init -q -b $B && git add -A && git -c user.name=ht-render -c user.email=noreply@github.com commit -qm "render outputs $GITHUB_SHA"
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} $B
       - uses: actions/upload-artifact@v4
         if: always()
         with:
