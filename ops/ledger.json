@@ -1171,14 +1171,16 @@
    "publish_date": "2026-12-23",
    "file": "HT_Chess_EP17_Botvinnik_Capablanca_up.mp4",
    "ids": {
-    "upload": "8263b4f2-0df5-40ad-89a0-1674292b91a2"
+    "upload": "8263b4f2-0df5-40ad-89a0-1674292b91a2",
+    "draft": "3bc00179-0dda-407d-afdf-a034c79f332e",
+    "revision": "925e1798"
    },
    "exp": {
     "hook": "question"
    },
    "hook": "WHY GIVE AWAY / THIS BISHOP? / ...WATCH THE PAWN.",
    "cta": "TAKE IT OR LEAVE IT?",
-   "state": "uploaded",
+   "state": "drafted",
    "history": [
     {
      "at": "2026-12-20T23:04:23Z",
@@ -1197,6 +1199,10 @@
     {
      "at": "2026-12-20T23:13:40Z",
      "state": "uploaded"
+    },
+    {
+     "at": "2026-12-20T23:13:52Z",
+     "state": "drafted"
     }
    ],
    "meta": {
