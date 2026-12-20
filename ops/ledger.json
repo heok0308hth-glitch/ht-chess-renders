@@ -1181,7 +1181,7 @@
    },
    "hook": "WHY GIVE AWAY / THIS BISHOP? / ...WATCH THE PAWN.",
    "cta": "TAKE IT OR LEAVE IT?",
-   "state": "published",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-20T23:04:23Z",
@@ -1208,6 +1208,11 @@
     {
      "at": "2026-12-20T23:14:31Z",
      "state": "published"
+    },
+    {
+     "at": "2026-12-20T23:14:37Z",
+     "state": "scheduled",
+     "note": "confirmed"
     }
    ],
    "meta": {
@@ -1234,7 +1239,8 @@
     "at": "2026-12-20T23:13:18Z",
     "fails": [],
     "warns": []
-   }
+   },
+   "note": "confirmed"
   },
   "EP18": {
    "ep": "EP18",
