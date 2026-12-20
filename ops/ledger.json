@@ -1335,7 +1335,7 @@
    },
    "hook": "WHY DID SPASSKY / CLAP FOR FISCHER? / ...WATCH THE ROOK.",
    "cta": "WOULD YOU HAVE CLAPPED?",
-   "state": "published",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-20T23:04:28Z",
@@ -1362,6 +1362,11 @@
     {
      "at": "2026-12-20T23:32:04Z",
      "state": "published"
+    },
+    {
+     "at": "2026-12-20T23:32:06Z",
+     "state": "scheduled",
+     "note": "confirmed"
     }
    ],
    "meta": {
@@ -1388,7 +1393,8 @@
     "at": "2026-12-20T23:31:00Z",
     "fails": [],
     "warns": []
-   }
+   },
+   "note": "confirmed"
   },
   "EP20": {
    "ep": "EP20",
