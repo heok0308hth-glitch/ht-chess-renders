@@ -563,7 +563,8 @@ function drawOverlay(t, M) {
     const rx = 60 + tw(sp.meta.result, 200, F.d); let tsz = 74; while (tw(sp.meta.title, tsz, F.d, 2) > 900 - rx && tsz > 40) tsz -= 4; txt(sp.meta.title, rx, 112, tsz, F.d, INKC, 'left', 'alphabetic', 2);
     let ssz = 36; while (tw(sp.meta.sub, ssz, F.m, 2) > 900 - rx && ssz > 22) ssz -= 2; txt(sp.meta.sub, rx + 2, 176, ssz, F.m, INKC, 'left', 'alphabetic', 2); g.restore();
     const b = eback(clamp((t - ec.t0 - 0.9) / 0.28)); if (b > 0) { g.save(); g.translate(70, 1388); g.scale(b, b); tcard(sp.meta.cta, 0, 0, 80, TEALC, PAPER, 10, 0, 940); g.restore(); }
-    if (sp.meta.credit) txt(sp.meta.credit, 540, 1520, 28, F.m, INKC, 'center', 'alphabetic', 5);
+    // EP17 (12-21): credit = byline inside the end-card header (bottom row is the CTA's; y1486 sat under the CTA card)
+    if (sp.meta.credit) { g.save(); g.translate(70, 228); g.scale(a, a); txt(sp.meta.credit, 912, 214, 22, F.m, INKC, 'right', 'alphabetic', 4); g.restore(); }
     g.restore();
   }
   ovTex.needsUpdate = true;
