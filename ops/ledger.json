@@ -1240,7 +1240,8 @@
     "fails": [],
     "warns": []
    },
-   "note": "confirmed"
+   "note": "confirmed",
+   "score": 87
   },
   "EP18": {
    "ep": "EP18",
