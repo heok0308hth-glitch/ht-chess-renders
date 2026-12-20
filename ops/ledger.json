@@ -1407,11 +1407,21 @@
    },
    "hook": "4 KING MOVES. / 1 MATE THREAT. / TIMMAN RESIGNS.",
    "cta": "WOULD YOU WALK YOUR KING?",
-   "state": "built",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-20T23:04:30Z",
      "state": "built"
+    },
+    {
+     "at": "2026-12-20T23:37:38Z",
+     "state": "gated",
+     "note": "PASS"
+    },
+    {
+     "at": "2026-12-20T23:37:38Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -1432,6 +1442,12 @@
     "categoryId": "20",
     "keyword": "nigel short",
     "publishAt": "2026-12-26T08:00:00+09:00"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-20T23:37:38Z",
+    "fails": [],
+    "warns": []
    }
   },
   "EP21": {
