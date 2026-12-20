@@ -1240,6 +1240,25 @@
      "state": "built"
     }
    ]
+  },
+  "EP21": {
+   "ep": "EP21",
+   "game": "PAULSEN vs MORPHY · NEW YORK 1857",
+   "publish_date": "2026-12-27",
+   "file": "HT_Chess_EP21_Paulsen_Morphy_up.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "question"
+   },
+   "hook": "WHY TRADE A QUEEN / FOR A BISHOP? / ...MORPHY KNEW.",
+   "cta": "WOULD YOU SAC THE QUEEN?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-20T23:04:33Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [
