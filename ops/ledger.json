@@ -1183,6 +1183,25 @@
      "state": "built"
     }
    ]
+  },
+  "EP18": {
+   "ep": "EP18",
+   "game": "KARPOV vs KASPAROV · WORLD CH. 1985 · G16",
+   "publish_date": "2026-12-24",
+   "file": "HT_Chess_EP18_Karpov_Kasparov_G16_up.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "number-contrast"
+   },
+   "hook": "2 KNIGHTS. / 1 LIVED ON d3. / 1 FORKED THE KING.",
+   "cta": "KARPOV OR KASPAROV?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-20T23:04:26Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [
