@@ -1258,7 +1258,7 @@
    },
    "hook": "2 KNIGHTS. / 1 LIVED ON d3. / 1 FORKED THE KING.",
    "cta": "KARPOV OR KASPAROV?",
-   "state": "published",
+   "state": "scheduled",
    "history": [
     {
      "at": "2026-12-20T23:04:26Z",
@@ -1285,6 +1285,11 @@
     {
      "at": "2026-12-20T23:22:52Z",
      "state": "published"
+    },
+    {
+     "at": "2026-12-20T23:22:54Z",
+     "state": "scheduled",
+     "note": "confirmed"
     }
    ],
    "meta": {
@@ -1311,7 +1316,8 @@
     "at": "2026-12-20T23:21:48Z",
     "fails": [],
     "warns": []
-   }
+   },
+   "note": "confirmed"
   },
   "EP19": {
    "ep": "EP19",
