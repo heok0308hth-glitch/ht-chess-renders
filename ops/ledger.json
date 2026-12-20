@@ -1324,13 +1324,15 @@
    "game": "FISCHER vs SPASSKY · WORLD CH. 1972 · G6",
    "publish_date": "2026-12-25",
    "file": "HT_Chess_EP19_Fischer_Spassky_G6_up.mp4",
-   "ids": {},
+   "ids": {
+    "upload": "481212c8-a096-401e-95c4-22d6c58beaf2"
+   },
    "exp": {
     "hook": "question"
    },
    "hook": "WHY DID SPASSKY / CLAP FOR FISCHER? / ...WATCH THE ROOK.",
    "cta": "WOULD YOU HAVE CLAPPED?",
-   "state": "approved",
+   "state": "uploaded",
    "history": [
     {
      "at": "2026-12-20T23:04:28Z",
@@ -1345,6 +1347,10 @@
      "at": "2026-12-20T23:31:01Z",
      "state": "approved",
      "note": "auto: gate PASS"
+    },
+    {
+     "at": "2026-12-20T23:31:32Z",
+     "state": "uploaded"
     }
    ],
    "meta": {
