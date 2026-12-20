@@ -1164,6 +1164,25 @@
    },
    "score": 87,
    "note": "confirmed"
+  },
+  "EP17": {
+   "ep": "EP17",
+   "game": "BOTVINNIK vs CAPABLANCA · AVRO 1938",
+   "publish_date": "2026-12-23",
+   "file": "HT_Chess_EP17_Botvinnik_Capablanca_up.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "question"
+   },
+   "hook": "WHY GIVE AWAY / THIS BISHOP? / ...WATCH THE PAWN.",
+   "cta": "TAKE IT OR LEAVE IT?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-20T23:04:23Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [
