@@ -1396,7 +1396,8 @@
     "fails": [],
     "warns": []
    },
-   "note": "confirmed"
+   "note": "confirmed",
+   "score": 85
   },
   "EP20": {
    "ep": "EP20",
