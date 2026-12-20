@@ -1221,6 +1221,25 @@
      "state": "built"
     }
    ]
+  },
+  "EP20": {
+   "ep": "EP20",
+   "game": "SHORT vs TIMMAN · TILBURG 1991",
+   "publish_date": "2026-12-26",
+   "file": "HT_Chess_EP20_Short_Timman_up.mp4",
+   "ids": {},
+   "exp": {
+    "hook": "number-contrast"
+   },
+   "hook": "4 KING MOVES. / 1 MATE THREAT. / TIMMAN RESIGNS.",
+   "cta": "WOULD YOU WALK YOUR KING?",
+   "state": "built",
+   "history": [
+    {
+     "at": "2026-12-20T23:04:30Z",
+     "state": "built"
+    }
+   ]
   }
  },
  "events": [
