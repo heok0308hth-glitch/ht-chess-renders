@@ -1330,11 +1330,21 @@
    },
    "hook": "WHY DID SPASSKY / CLAP FOR FISCHER? / ...WATCH THE ROOK.",
    "cta": "WOULD YOU HAVE CLAPPED?",
-   "state": "built",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-20T23:04:28Z",
      "state": "built"
+    },
+    {
+     "at": "2026-12-20T23:31:01Z",
+     "state": "gated",
+     "note": "PASS"
+    },
+    {
+     "at": "2026-12-20T23:31:01Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -1355,6 +1365,12 @@
     "categoryId": "20",
     "keyword": "fischer spassky",
     "publishAt": "2026-12-25T08:00:00+09:00"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-20T23:31:00Z",
+    "fails": [],
+    "warns": []
    }
   },
   "EP20": {
