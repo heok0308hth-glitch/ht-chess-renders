@@ -1176,11 +1176,21 @@
    },
    "hook": "WHY GIVE AWAY / THIS BISHOP? / ...WATCH THE PAWN.",
    "cta": "TAKE IT OR LEAVE IT?",
-   "state": "built",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-20T23:04:23Z",
      "state": "built"
+    },
+    {
+     "at": "2026-12-20T23:13:18Z",
+     "state": "gated",
+     "note": "PASS"
+    },
+    {
+     "at": "2026-12-20T23:13:18Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -1201,6 +1211,12 @@
     "categoryId": "20",
     "keyword": "capablanca",
     "publishAt": "2026-12-23T08:00:00+09:00"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-20T23:13:18Z",
+    "fails": [],
+    "warns": []
    }
   },
   "EP18": {
