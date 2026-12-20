@@ -1467,11 +1467,21 @@
    },
    "hook": "WHY TRADE A QUEEN / FOR A BISHOP? / ...MORPHY KNEW.",
    "cta": "WOULD YOU SAC THE QUEEN?",
-   "state": "built",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-20T23:04:33Z",
      "state": "built"
+    },
+    {
+     "at": "2026-12-20T23:43:04Z",
+     "state": "gated",
+     "note": "PASS"
+    },
+    {
+     "at": "2026-12-20T23:43:04Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -1492,6 +1502,12 @@
     "categoryId": "20",
     "keyword": "morphy",
     "publishAt": "2026-12-27T08:00:00+09:00"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-20T23:43:04Z",
+    "fails": [],
+    "warns": []
    }
   }
  },
