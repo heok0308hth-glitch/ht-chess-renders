@@ -1248,14 +1248,16 @@
    "publish_date": "2026-12-24",
    "file": "HT_Chess_EP18_Karpov_Kasparov_G16_up.mp4",
    "ids": {
-    "upload": "3fe3199b-5686-4324-8f4d-9716bb8bd9f5"
+    "upload": "3fe3199b-5686-4324-8f4d-9716bb8bd9f5",
+    "draft": "65bd5fd0-af0e-43dd-b674-c94e45823da8",
+    "revision": "9bb34297"
    },
    "exp": {
     "hook": "number-contrast"
    },
    "hook": "2 KNIGHTS. / 1 LIVED ON d3. / 1 FORKED THE KING.",
    "cta": "KARPOV OR KASPAROV?",
-   "state": "uploaded",
+   "state": "drafted",
    "history": [
     {
      "at": "2026-12-20T23:04:26Z",
@@ -1274,6 +1276,10 @@
     {
      "at": "2026-12-20T23:22:21Z",
      "state": "uploaded"
+    },
+    {
+     "at": "2026-12-20T23:22:24Z",
+     "state": "drafted"
     }
    ],
    "meta": {
