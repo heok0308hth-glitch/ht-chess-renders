@@ -1327,14 +1327,15 @@
    "ids": {
     "upload": "481212c8-a096-401e-95c4-22d6c58beaf2",
     "draft": "f95bc289-0ae8-48d6-8e9c-efcff714b8bb",
-    "revision": "824c98d1"
+    "revision": "824c98d1",
+    "video": "dzMUBS7GJR4"
    },
    "exp": {
     "hook": "question"
    },
    "hook": "WHY DID SPASSKY / CLAP FOR FISCHER? / ...WATCH THE ROOK.",
    "cta": "WOULD YOU HAVE CLAPPED?",
-   "state": "drafted",
+   "state": "published",
    "history": [
     {
      "at": "2026-12-20T23:04:28Z",
@@ -1357,6 +1358,10 @@
     {
      "at": "2026-12-20T23:31:35Z",
      "state": "drafted"
+    },
+    {
+     "at": "2026-12-20T23:32:04Z",
+     "state": "published"
     }
    ],
    "meta": {
@@ -1525,6 +1530,13 @@
    "via": "vidiq",
    "ep": "EP18",
    "video": "m-LrxH7vPEg"
+  },
+  {
+   "at": "2026-12-20T23:32:04Z",
+   "kind": "publish",
+   "via": "vidiq",
+   "ep": "EP19",
+   "video": "dzMUBS7GJR4"
   }
  ],
  "experiments": [],
