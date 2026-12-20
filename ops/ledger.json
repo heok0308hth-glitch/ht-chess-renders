@@ -1250,14 +1250,15 @@
    "ids": {
     "upload": "3fe3199b-5686-4324-8f4d-9716bb8bd9f5",
     "draft": "65bd5fd0-af0e-43dd-b674-c94e45823da8",
-    "revision": "9bb34297"
+    "revision": "9bb34297",
+    "video": "m-LrxH7vPEg"
    },
    "exp": {
     "hook": "number-contrast"
    },
    "hook": "2 KNIGHTS. / 1 LIVED ON d3. / 1 FORKED THE KING.",
    "cta": "KARPOV OR KASPAROV?",
-   "state": "drafted",
+   "state": "published",
    "history": [
     {
      "at": "2026-12-20T23:04:26Z",
@@ -1280,6 +1281,10 @@
     {
      "at": "2026-12-20T23:22:24Z",
      "state": "drafted"
+    },
+    {
+     "at": "2026-12-20T23:22:52Z",
+     "state": "published"
     }
    ],
    "meta": {
@@ -1479,6 +1484,13 @@
    "via": "vidiq",
    "ep": "EP17",
    "video": "cyyKAOhmC5s"
+  },
+  {
+   "at": "2026-12-20T23:22:52Z",
+   "kind": "publish",
+   "via": "vidiq",
+   "ep": "EP18",
+   "video": "m-LrxH7vPEg"
   }
  ],
  "experiments": [],
