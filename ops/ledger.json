@@ -1173,14 +1173,15 @@
    "ids": {
     "upload": "8263b4f2-0df5-40ad-89a0-1674292b91a2",
     "draft": "3bc00179-0dda-407d-afdf-a034c79f332e",
-    "revision": "925e1798"
+    "revision": "925e1798",
+    "video": "cyyKAOhmC5s"
    },
    "exp": {
     "hook": "question"
    },
    "hook": "WHY GIVE AWAY / THIS BISHOP? / ...WATCH THE PAWN.",
    "cta": "TAKE IT OR LEAVE IT?",
-   "state": "drafted",
+   "state": "published",
    "history": [
     {
      "at": "2026-12-20T23:04:23Z",
@@ -1203,6 +1204,10 @@
     {
      "at": "2026-12-20T23:13:52Z",
      "state": "drafted"
+    },
+    {
+     "at": "2026-12-20T23:14:31Z",
+     "state": "published"
     }
    ],
    "meta": {
@@ -1433,6 +1438,13 @@
    "via": "vidiq",
    "ep": "EP16",
    "video": "Mcrjwez3pKk"
+  },
+  {
+   "at": "2026-12-20T23:14:31Z",
+   "kind": "publish",
+   "via": "vidiq",
+   "ep": "EP17",
+   "video": "cyyKAOhmC5s"
   }
  ],
  "experiments": [],
