@@ -1253,11 +1253,21 @@
    },
    "hook": "2 KNIGHTS. / 1 LIVED ON d3. / 1 FORKED THE KING.",
    "cta": "KARPOV OR KASPAROV?",
-   "state": "built",
+   "state": "approved",
    "history": [
     {
      "at": "2026-12-20T23:04:26Z",
      "state": "built"
+    },
+    {
+     "at": "2026-12-20T23:21:49Z",
+     "state": "gated",
+     "note": "PASS"
+    },
+    {
+     "at": "2026-12-20T23:21:49Z",
+     "state": "approved",
+     "note": "auto: gate PASS"
     }
    ],
    "meta": {
@@ -1278,6 +1288,12 @@
     "categoryId": "20",
     "keyword": "kasparov",
     "publishAt": "2026-12-24T08:00:00+09:00"
+   },
+   "gate": {
+    "verdict": "PASS",
+    "at": "2026-12-20T23:21:48Z",
+    "fails": [],
+    "warns": []
    }
   },
   "EP19": {
