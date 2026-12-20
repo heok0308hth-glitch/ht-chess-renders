@@ -1413,7 +1413,7 @@
    "n": 1,
    "game": "Immortal Game",
    "status": "used",
-   "ep": "EP21",
+   "ep": "EP03",
    "pgn": "1. e4 e5 2. f4 exf4 3. Bc4 Qh4+ 4. Kf1 b5 5. Bxb5 Nf6 6. Nf3 Qh6 7. d3 Nh5 8. Nh4 Qg5 9. Nf5 c6 10. g4 Nf6 11. Rg1 cxb5 12. h4 Qg6 13. h5 Qg5 14. Qf3 Ng8 15. Bxf4 Qf6 16. Nc3 Bc5 17. Nd5 Qxb2 18. Bd6 Bxg1 19. e5 Qxa1+ 20. Ke2 Na6 21. Nxg7+ Kd8 22. Qf6+ Nxf6 23. Be7# 1-0",
    "sources": [
     "en.wikipedia.org/wiki/Immortal_Game",
@@ -1552,12 +1552,13 @@
   {
    "n": 13,
    "game": "Botvinnik vs Capablanca, AVRO 1938",
-   "status": "verified",
+   "status": "used",
    "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. cxd5 exd5 8. Bd3 O-O 9. Ne2 b6 10. O-O Ba6 11. Bxa6 Nxa6 12. Bb2 Qd7 13. a4 Rfe8 14. Qd3 c4 15. Qc2 Nb8 16. Rae1 Nc6 17. Ng3 Na5 18. f3 Nb3 19. e4 Qxa4 20. e5 Nd7 21. Qf2 g6 22. f4 f5 23. exf6 Nxf6 24. f5 Rxe1 25. Rxe1 Re8 26. Re6 Rxe6 27. fxe6 Kg7 28. Qf4 Qe8 29. Qe5 Qe7 30. Ba3 Qxa3 31. Nh5+ gxh5 32. Qg5+ Kf8 33. Qxf6+ Kg8 34. e7 Qc1+ 35. Kf2 Qc2+ 36. Kg3 Qd3+ 37. Kh4 Qe4+ 38. Kxh5 Qe2+ 39. Kh4 Qe4+ 40. g4 Qe1+ 41. Kh5",
    "sources": [
     "en.wikipedia.org/wiki/Botvinnik_versus_Capablanca",
     "chesscafe.com/text/avro.txt"
-   ]
+   ],
+   "ep": "EP17"
   },
   {
    "n": 14,
@@ -1574,37 +1575,40 @@
     "lichess.org/video/8a9gVFXieT0",
     "stabroeknews.com/2013/features/07/14/chess-66"
    ],
-   "ep": "EP19"
+   "ep": "EP18"
   },
   {
    "n": 16,
    "game": "Fischer vs Spassky, World Ch. Game 6, 1972",
-   "status": "verified",
+   "status": "used",
    "pgn": "1. c4 e6 2. Nf3 d5 3. d4 Nf6 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bh4 b6 8. cxd5 Nxd5 9. Bxe7 Qxe7 10. Nxd5 exd5 11. Rc1 Be6 12. Qa4 c5 13. Qa3 Rc8 14. Bb5 a6 15. dxc5 bxc5 16. O-O Ra7 17. Be2 Nd7 18. Nd4 Qf8 19. Nxe6 fxe6 20. e4 d4 21. f4 Qe7 22. e5 Rb8 23. Bc4 Kh8 24. Qh3 Nf8 25. b3 a5 26. f5 exf5 27. Rxf5 Nh7 28. Rcf1 Qd8 29. Qg3 Re7 30. h4 Rbb7 31. e6 Rbc7 32. Qe5 Qe8 33. a4 Qd8 34. R1f2 Qe8 35. R2f3 Qd8 36. Bd3 Qe8 37. Qe4 Nf6 38. Rxf6 gxf6 39. Rxf6 Kg8 40. Bc4 Kh8 41. Qf4",
    "sources": [
     "en.chessbase.com/post/50-years-ago-today-fischer-spassky-game-six",
     "lichess.org/hu/video/DvvwK3dDG9E"
-   ]
+   ],
+   "ep": "EP19"
   },
   {
    "n": 17,
    "game": "Short vs Timman, Tilburg 1991 (king walk)",
-   "status": "verified",
+   "status": "used",
    "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. Nf3 g6 5. Bc4 Nb6 6. Bb3 Bg7 7. Qe2 Nc6 8. O-O O-O 9. h3 a5 10. a4 dxe5 11. dxe5 Nd4 12. Nxd4 Qxd4 13. Re1 e6 14. Nd2 Nd5 15. Nf3 Qc5 16. Qe4 Qb4 17. Bc4 Nb6 18. b3 Nxc4 19. bxc4 Re8 20. Rd1 Qc5 21. Qh4 b6 22. Be3 Qc6 23. Bh6 Bh8 24. Rd8 Bb7 25. Rad1 Bg7 26. R8d7 Rf8 27. Bxg7 Kxg7 28. R1d4 Rae8 29. Qf6+ Kg8 30. h4 h5 31. Kh2 Rc8 32. Kg3 Rce8 33. Kf4 Bc8 34. Kg5",
    "sources": [
     "en.chessbase.com/portals/4/files/news/2005/games/short40.htm",
     "archive.spectator.co.uk 1991-11-02 (1-13 & 32-34) + books.chessbase.com modern-classics (28-34)"
-   ]
+   ],
+   "ep": "EP20"
   },
   {
    "n": 18,
    "game": "Morphy vs Paulsen, New York 1857",
-   "status": "verified",
+   "status": "used",
    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bc5 5. O-O O-O 6. Nxe5 Re8 7. Nxc6 dxc6 8. Bc4 b5 9. Be2 Nxe4 10. Nxe4 Rxe4 11. Bf3 Re6 12. c3 Qd3 13. b4 Bb6 14. a4 bxa4 15. Qxa4 Bd7 16. Ra2 Rae8 17. Qa6 Qxf3 18. gxf3 Rg6+ 19. Kh1 Bh3 20. Rd1 Bg2+ 21. Kg1 Bxf3+ 22. Kf1 Bg2+ 23. Kg1 Bh3+ 24. Kh1 Bxf2 25. Qf1 Bxf1 26. Rxf1 Re2 27. Ra1 Rh6 28. d4 Be3",
    "sources": [
     "lichess.org/study/embed/XNplF9gb/bH2PAcl3",
     "chess.com/blog/ChrisBazzle/louis-paulsen-vs-paul-morphy-new-york-1857-unforgettable-game"
-   ]
+   ],
+   "ep": "EP21"
   },
   {
    "n": 19,
@@ -1619,8 +1623,7 @@
   {
    "n": 21,
    "game": "Aronian vs Anand, Wijk aan Zee 2013",
-   "status": "used",
-   "ep": "EP17"
+   "status": "todo"
   },
   {
    "n": 22,
@@ -1640,8 +1643,7 @@
   {
    "n": 25,
    "game": "Bai Jinshi vs Ding Liren, Chinese League 2017",
-   "status": "used",
-   "ep": "EP20"
+   "status": "todo"
   },
   {
    "n": 26,
